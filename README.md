@@ -102,7 +102,3 @@ Datasetlar repoga kiritilmagan, ularni `scripts/download_data.sh` yuklab oladi.
 - "Yotish" faqat bitta datasetda bor, shuning uchun u boshqa harakatlarga qaraganda kamroq aniq. Bu holda "O‘rgatish" funksiyasi yordam beradi.
 - Telefon shim cho‘ntagida bo‘lsa, chalqancha yotishni o‘tirishdan ajratish qiyin: ikkala holatda ham son bir xil turadi.
 - Telefon stolda yotgan holatni model hozircha alohida tanimaydi.
-
-## Litsenziya
-
-[MIT](LICENSE): bemalol foydalaning, o‘zgartiring va tarqating.
