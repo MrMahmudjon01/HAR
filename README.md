@@ -1,4 +1,4 @@
-# Harakat: telefon sensorlari bilan harakatni tanish
+# HARakat: telefon sensorlari bilan harakatni tanish
 
 **Smartphone Human Activity Recognition (HAR):** CNN vs LSTM vs CNN-LSTM comparison on UCI HAR, a model trained on 4 datasets (UCI HAR, MotionSense, WISDM, HHAR), and an Android app that runs the model on-device. Documentation is in Uzbek.
 
@@ -49,8 +49,8 @@ Telefondagi model: CNN, 49 ming parametr, 193 KB. Bitta oyna (2,56 soniyalik sig
 ## Loyihani kompyuterda ishga tushirish
 
 ```bash
-git clone https://github.com/MrMahmudjon01/smartphone-human-activity-recognition.git
-cd smartphone-human-activity-recognition
+git clone https://github.com/MrMahmudjon01/HARakat.git
+cd HARakat
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
