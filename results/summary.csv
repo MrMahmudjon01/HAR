@@ -1,0 +1,4 @@
+model,Parametrlar,"Test aniqligi, %",Macro F1,"Epoxa vaqti, s","O‘qitish vaqti, s","GPU xotira, MB","Inferens GPU, ms","Inferens CPU, ms"
+CNN,49478,91.34 ± 0.65,0.9139 ± 0.0065,0.24,3.0,113.3,0.36,0.22
+LSTM,52870,89.15 ± 1.27,0.8918 ± 0.0125,0.25,5.0,425.8,0.27,0.54
+CNN-LSTM,57414,90.60 ± 1.27,0.9068 ± 0.0128,0.24,3.5,275.3,0.39,0.37

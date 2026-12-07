@@ -1,0 +1,762 @@
+[23:56:35] Qurilma: NVIDIA GeForce RTX 2050
+[23:56:35] === main__CNN__ch9__f1.0__s42: 49478 parametr, train 5922 namuna ===
+[23:56:37] CNN/s42 ep  1 | train 0.877 | val 0.935 loss 0.254 |  0.7s | GPU 57°C 70% 13.4W | CPU 86°C | fan 2688/0 rpm *
+[23:56:37] CNN/s42 ep  2 | train 0.949 | val 0.904 loss 0.265 |  0.2s | GPU 59°C 70% 18.9W | CPU 86°C | fan 2702/0 rpm
+[23:56:37] CNN/s42 ep  3 | train 0.953 | val 0.952 loss 0.275 |  0.2s | GPU 59°C 85% 22.7W | CPU 86°C | fan 2712/0 rpm
+[23:56:38] CNN/s42 ep  4 | train 0.955 | val 0.939 loss 0.298 |  0.2s | GPU 59°C 92% 26.4W | CPU 87°C | fan 2705/0 rpm
+[23:56:38] CNN/s42 ep  5 | train 0.957 | val 0.917 loss 0.337 |  0.2s | GPU 59°C 92% 28.1W | CPU 87°C | fan 2685/0 rpm
+[23:56:38] CNN/s42 ep  6 | train 0.957 | val 0.906 loss 0.356 |  0.2s | GPU 60°C 93% 28.3W | CPU 87°C | fan 2695/0 rpm
+[23:56:39] CNN/s42 ep  7 | train 0.959 | val 0.919 loss 0.369 |  0.2s | GPU 60°C 93% 28.6W | CPU 87°C | fan 2725/0 rpm
+[23:56:39] CNN/s42 ep  8 | train 0.960 | val 0.903 loss 0.427 |  0.2s | GPU 60°C 61% 28.3W | CPU 88°C | fan 2702/0 rpm
+[23:56:39] CNN/s42 ep  9 | train 0.959 | val 0.918 loss 0.380 |  0.2s | GPU 60°C 61% 28.3W | CPU 88°C | fan 2678/0 rpm
+[23:56:39] CNN/s42 early stopping: 9-epoxa
+[23:56:39] main__CNN__ch9__f1.0__s42: TEST aniqlik 0.9070, macro F1 0.9071
+[23:56:39] === main__CNN__ch9__f1.0__s7: 49478 parametr, train 5922 namuna ===
+[23:56:40] CNN/s7 ep  1 | train 0.878 | val 0.929 loss 0.272 |  0.2s | GPU 60°C 49% 26.6W | CPU 87°C | fan 2681/0 rpm *
+[23:56:40] CNN/s7 ep  2 | train 0.949 | val 0.845 loss 0.369 |  0.2s | GPU 60°C 50% 26.4W | CPU 87°C | fan 2725/0 rpm
+[23:56:40] CNN/s7 ep  3 | train 0.954 | val 0.950 loss 0.256 |  0.2s | GPU 60°C 50% 26.6W | CPU 86°C | fan 2725/0 rpm *
+[23:56:40] CNN/s7 ep  4 | train 0.951 | val 0.913 loss 0.283 |  0.2s | GPU 60°C 62% 27.8W | CPU 86°C | fan 2708/0 rpm
+[23:56:41] CNN/s7 ep  5 | train 0.957 | val 0.910 loss 0.327 |  0.2s | GPU 60°C 62% 28.2W | CPU 86°C | fan 2685/0 rpm
+[23:56:41] CNN/s7 ep  6 | train 0.958 | val 0.922 loss 0.320 |  0.2s | GPU 60°C 62% 28.8W | CPU 86°C | fan 2698/0 rpm
+[23:56:41] CNN/s7 ep  7 | train 0.960 | val 0.876 loss 0.443 |  0.2s | GPU 60°C 93% 28.8W | CPU 85°C | fan 2732/0 rpm
+[23:56:42] CNN/s7 ep  8 | train 0.961 | val 0.899 loss 0.333 |  0.2s | GPU 61°C 93% 28.3W | CPU 85°C | fan 2708/0 rpm
+[23:56:42] CNN/s7 ep  9 | train 0.963 | val 0.920 loss 0.377 |  0.2s | GPU 61°C 93% 28.2W | CPU 85°C | fan 2652/0 rpm
+[23:56:42] CNN/s7 ep 10 | train 0.961 | val 0.919 loss 0.398 |  0.2s | GPU 61°C 93% 28.3W | CPU 85°C | fan 2695/0 rpm
+[23:56:42] CNN/s7 ep 11 | train 0.962 | val 0.926 loss 0.398 |  0.2s | GPU 61°C 53% 28.3W | CPU 85°C | fan 2722/0 rpm
+[23:56:42] CNN/s7 early stopping: 11-epoxa
+[23:56:42] main__CNN__ch9__f1.0__s7: TEST aniqlik 0.9199, macro F1 0.9202
+[23:56:43] === main__CNN__ch9__f1.0__s2024: 49478 parametr, train 5922 namuna ===
+[23:56:43] CNN/s2024 ep  1 | train 0.865 | val 0.915 loss 0.279 |  0.2s | GPU 61°C 53% 26.6W | CPU 86°C | fan 2691/0 rpm *
+[23:56:43] CNN/s2024 ep  2 | train 0.950 | val 0.945 loss 0.248 |  0.2s | GPU 61°C 53% 27.1W | CPU 85°C | fan 2675/0 rpm *
+[23:56:43] CNN/s2024 ep  3 | train 0.954 | val 0.950 loss 0.282 |  0.2s | GPU 61°C 53% 26.7W | CPU 85°C | fan 2691/0 rpm
+[23:56:44] CNN/s2024 ep  4 | train 0.951 | val 0.898 loss 0.303 |  0.2s | GPU 61°C 53% 28.6W | CPU 86°C | fan 2746/0 rpm
+[23:56:44] CNN/s2024 ep  5 | train 0.958 | val 0.927 loss 0.328 |  0.2s | GPU 61°C 53% 28.6W | CPU 86°C | fan 2719/0 rpm
+[23:56:44] CNN/s2024 ep  6 | train 0.955 | val 0.925 loss 0.329 |  0.2s | GPU 61°C 53% 28.4W | CPU 86°C | fan 2658/0 rpm
+[23:56:44] CNN/s2024 ep  7 | train 0.959 | val 0.928 loss 0.364 |  0.2s | GPU 61°C 53% 28.4W | CPU 86°C | fan 2658/0 rpm
+[23:56:45] CNN/s2024 ep  8 | train 0.963 | val 0.911 loss 0.365 |  0.2s | GPU 62°C 93% 28.7W | CPU 87°C | fan 2715/0 rpm
+[23:56:45] CNN/s2024 ep  9 | train 0.962 | val 0.915 loss 0.374 |  0.2s | GPU 61°C 93% 28.8W | CPU 87°C | fan 2743/0 rpm
+[23:56:45] CNN/s2024 ep 10 | train 0.963 | val 0.914 loss 0.394 |  0.2s | GPU 61°C 53% 28.9W | CPU 87°C | fan 2681/0 rpm
+[23:56:45] CNN/s2024 early stopping: 10-epoxa
+[23:56:45] main__CNN__ch9__f1.0__s2024: TEST aniqlik 0.9131, macro F1 0.9143
+[23:56:45] === main__LSTM__ch9__f1.0__s42: 52870 parametr, train 5922 namuna ===
+[23:56:46] LSTM/s42 ep  1 | train 0.444 | val 0.583 loss 0.922 |  0.3s | GPU 62°C 53% 27.3W | CPU 89°C | fan 2715/0 rpm *
+[23:56:46] LSTM/s42 ep  2 | train 0.683 | val 0.672 loss 0.682 |  0.2s | GPU 62°C 53% 28.3W | CPU 91°C | fan 2708/0 rpm *
+[23:56:46] LSTM/s42 ep  3 | train 0.841 | val 0.852 loss 0.428 |  0.3s | GPU 62°C 53% 29.4W | CPU 93°C | fan 2691/0 rpm *
+[23:56:47] LSTM/s42 ep  4 | train 0.906 | val 0.902 loss 0.338 |  0.3s | GPU 63°C 53% 32.6W | CPU 94°C | fan 2722/0 rpm *
+[23:56:47] LSTM/s42 ep  5 | train 0.932 | val 0.885 loss 0.330 |  0.3s | GPU 62°C 53% 32.7W | CPU 93°C | fan 2688/0 rpm *
+[23:56:47] LSTM/s42 ep  6 | train 0.939 | val 0.885 loss 0.304 |  0.2s | GPU 63°C 59% 32.9W | CPU 95°C | fan 2698/0 rpm *
+[23:56:48] LSTM/s42 ep  7 | train 0.947 | val 0.896 loss 0.345 |  0.3s | GPU 63°C 59% 32.8W | CPU 96°C | fan 2743/0 rpm
+[23:56:48] LSTM/s42 ep  8 | train 0.945 | val 0.935 loss 0.284 |  0.3s | GPU 63°C 59% 32.7W | CPU 96°C | fan 2708/0 rpm *
+[23:56:48] LSTM/s42 ep  9 | train 0.946 | val 0.847 loss 0.444 |  0.2s | GPU 63°C 59% 32.8W | CPU 97°C | fan 2698/0 rpm
+[23:56:49] LSTM/s42 ep 10 | train 0.950 | val 0.909 loss 0.305 |  0.3s | GPU 63°C 59% 32.0W | CPU 97°C | fan 2695/0 rpm
+[23:56:49] LSTM/s42 ep 11 | train 0.956 | val 0.895 loss 0.381 |  0.3s | GPU 63°C 54% 31.5W | CPU 97°C | fan 2712/0 rpm
+[23:56:49] LSTM/s42 ep 12 | train 0.957 | val 0.929 loss 0.323 |  0.3s | GPU 63°C 54% 31.1W | CPU 97°C | fan 2642/0 rpm
+[23:56:50] LSTM/s42 ep 13 | train 0.958 | val 0.877 loss 0.367 |  0.3s | GPU 63°C 54% 32.2W | CPU 97°C | fan 2665/0 rpm
+[23:56:50] LSTM/s42 ep 14 | train 0.959 | val 0.901 loss 0.371 |  0.3s | GPU 63°C 58% 32.9W | CPU 97°C | fan 2702/0 rpm
+[23:56:50] LSTM/s42 ep 15 | train 0.959 | val 0.898 loss 0.409 |  0.3s | GPU 64°C 88% 32.7W | CPU 97°C | fan 2719/0 rpm
+[23:56:50] LSTM/s42 ep 16 | train 0.959 | val 0.892 loss 0.376 |  0.3s | GPU 64°C 88% 32.6W | CPU 96°C | fan 2688/0 rpm
+[23:56:50] LSTM/s42 early stopping: 16-epoxa
+[23:56:51] main__LSTM__ch9__f1.0__s42: TEST aniqlik 0.8826, macro F1 0.8835
+[23:56:51] === main__LSTM__ch9__f1.0__s7: 52870 parametr, train 5922 namuna ===
+[23:56:51] LSTM/s7 ep  1 | train 0.443 | val 0.553 loss 1.010 |  0.3s | GPU 64°C 9% 29.8W | CPU 97°C | fan 2715/0 rpm *
+[23:56:51] LSTM/s7 ep  2 | train 0.669 | val 0.712 loss 0.766 |  0.3s | GPU 64°C 9% 29.9W | CPU 97°C | fan 2678/0 rpm *
+[23:56:52] LSTM/s7 ep  3 | train 0.764 | val 0.745 loss 0.610 |  0.3s | GPU 64°C 9% 29.2W | CPU 97°C | fan 2705/0 rpm *
+[23:56:52] LSTM/s7 ep  4 | train 0.848 | val 0.827 loss 0.520 |  0.3s | GPU 64°C 59% 32.1W | CPU 98°C | fan 2695/0 rpm *
+[23:56:52] LSTM/s7 ep  5 | train 0.915 | val 0.869 loss 0.366 |  0.3s | GPU 64°C 89% 32.1W | CPU 98°C | fan 2712/0 rpm *
+[23:56:53] LSTM/s7 ep  6 | train 0.924 | val 0.881 loss 0.440 |  0.3s | GPU 64°C 89% 32.5W | CPU 98°C | fan 2719/0 rpm
+[23:56:53] LSTM/s7 ep  7 | train 0.938 | val 0.908 loss 0.325 |  0.3s | GPU 64°C 52% 32.3W | CPU 97°C | fan 2681/0 rpm *
+[23:56:53] LSTM/s7 ep  8 | train 0.952 | val 0.915 loss 0.331 |  0.3s | GPU 64°C 52% 32.0W | CPU 97°C | fan 2719/0 rpm
+[23:56:53] LSTM/s7 ep  9 | train 0.949 | val 0.920 loss 0.316 |  0.3s | GPU 65°C 52% 32.1W | CPU 97°C | fan 2675/0 rpm *
+[23:56:54] LSTM/s7 ep 10 | train 0.957 | val 0.895 loss 0.295 |  0.3s | GPU 65°C 86% 32.2W | CPU 96°C | fan 2705/0 rpm *
+[23:56:54] LSTM/s7 ep 11 | train 0.956 | val 0.861 loss 0.481 |  0.2s | GPU 65°C 91% 31.6W | CPU 96°C | fan 2668/0 rpm
+[23:56:54] LSTM/s7 ep 12 | train 0.956 | val 0.871 loss 0.458 |  0.2s | GPU 65°C 91% 31.8W | CPU 96°C | fan 2719/1913 rpm
+[23:56:55] LSTM/s7 ep 13 | train 0.960 | val 0.865 loss 0.503 |  0.2s | GPU 65°C 90% 32.3W | CPU 96°C | fan 2722/2032 rpm
+[23:56:55] LSTM/s7 ep 14 | train 0.956 | val 0.880 loss 0.388 |  0.2s | GPU 65°C 90% 33.3W | CPU 96°C | fan 2658/2109 rpm
+[23:56:55] LSTM/s7 ep 15 | train 0.958 | val 0.876 loss 0.473 |  0.2s | GPU 65°C 51% 33.3W | CPU 96°C | fan 2678/2202 rpm
+[23:56:56] LSTM/s7 ep 16 | train 0.959 | val 0.877 loss 0.455 |  0.2s | GPU 65°C 51% 33.3W | CPU 96°C | fan 2719/2301 rpm
+[23:56:56] LSTM/s7 ep 17 | train 0.963 | val 0.877 loss 0.460 |  0.2s | GPU 65°C 51% 33.3W | CPU 96°C | fan 2681/2409 rpm
+[23:56:56] LSTM/s7 ep 18 | train 0.961 | val 0.857 loss 0.482 |  0.2s | GPU 65°C 51% 33.5W | CPU 97°C | fan 2712/2411 rpm
+[23:56:56] LSTM/s7 early stopping: 18-epoxa
+[23:56:56] main__LSTM__ch9__f1.0__s7: TEST aniqlik 0.9060, macro F1 0.9061
+[23:56:56] === main__LSTM__ch9__f1.0__s2024: 52870 parametr, train 5922 namuna ===
+[23:56:57] LSTM/s2024 ep  1 | train 0.463 | val 0.550 loss 0.898 |  0.2s | GPU 65°C 51% 30.7W | CPU 97°C | fan 2708/2398 rpm *
+[23:56:57] LSTM/s2024 ep  2 | train 0.690 | val 0.743 loss 0.640 |  0.2s | GPU 65°C 51% 30.8W | CPU 97°C | fan 2658/2398 rpm *
+[23:56:57] LSTM/s2024 ep  3 | train 0.889 | val 0.890 loss 0.376 |  0.2s | GPU 65°C 63% 30.7W | CPU 97°C | fan 2665/2395 rpm *
+[23:56:58] LSTM/s2024 ep  4 | train 0.935 | val 0.891 loss 0.310 |  0.2s | GPU 65°C 63% 33.0W | CPU 96°C | fan 2746/2393 rpm *
+[23:56:58] LSTM/s2024 ep  5 | train 0.944 | val 0.876 loss 0.356 |  0.2s | GPU 65°C 63% 33.0W | CPU 97°C | fan 2708/2398 rpm
+[23:56:58] LSTM/s2024 ep  6 | train 0.950 | val 0.935 loss 0.239 |  0.2s | GPU 65°C 63% 33.0W | CPU 97°C | fan 2685/2436 rpm *
+[23:56:59] LSTM/s2024 ep  7 | train 0.948 | val 0.876 loss 0.293 |  0.2s | GPU 66°C 63% 33.4W | CPU 97°C | fan 2705/2406 rpm
+[23:56:59] LSTM/s2024 ep  8 | train 0.949 | val 0.908 loss 0.375 |  0.2s | GPU 66°C 54% 33.5W | CPU 97°C | fan 2702/2387 rpm
+[23:56:59] LSTM/s2024 ep  9 | train 0.949 | val 0.907 loss 0.350 |  0.2s | GPU 66°C 54% 33.4W | CPU 97°C | fan 2708/2403 rpm
+[23:56:59] LSTM/s2024 ep 10 | train 0.955 | val 0.913 loss 0.363 |  0.2s | GPU 66°C 54% 33.4W | CPU 96°C | fan 2675/2385 rpm
+[23:57:00] LSTM/s2024 ep 11 | train 0.957 | val 0.915 loss 0.348 |  0.2s | GPU 66°C 90% 33.6W | CPU 97°C | fan 2722/2433 rpm
+[23:57:00] LSTM/s2024 ep 12 | train 0.960 | val 0.849 loss 0.384 |  0.2s | GPU 66°C 90% 33.5W | CPU 97°C | fan 2695/2414 rpm
+[23:57:00] LSTM/s2024 ep 13 | train 0.959 | val 0.870 loss 0.453 |  0.2s | GPU 66°C 90% 33.5W | CPU 96°C | fan 2688/2374 rpm
+[23:57:01] LSTM/s2024 ep 14 | train 0.960 | val 0.873 loss 0.431 |  0.2s | GPU 66°C 90% 33.5W | CPU 95°C | fan 2702/2420 rpm
+[23:57:01] LSTM/s2024 early stopping: 14-epoxa
+[23:57:01] main__LSTM__ch9__f1.0__s2024: TEST aniqlik 0.8860, macro F1 0.8857
+[23:57:01] === main__CNN-LSTM__ch9__f1.0__s42: 57414 parametr, train 5922 namuna ===
+[23:57:01] CNN-LSTM/s42 ep  1 | train 0.748 | val 0.806 loss 0.473 |  0.2s | GPU 65°C 90% 29.8W | CPU 94°C | fan 2702/2385 rpm *
+[23:57:01] CNN-LSTM/s42 ep  2 | train 0.932 | val 0.902 loss 0.288 |  0.2s | GPU 65°C 82% 28.6W | CPU 93°C | fan 2685/2411 rpm *
+[23:57:02] CNN-LSTM/s42 ep  3 | train 0.942 | val 0.946 loss 0.219 |  0.2s | GPU 65°C 82% 27.5W | CPU 92°C | fan 2691/2398 rpm *
+[23:57:02] CNN-LSTM/s42 ep  4 | train 0.950 | val 0.918 loss 0.320 |  0.2s | GPU 65°C 82% 29.2W | CPU 92°C | fan 2722/2409 rpm
+[23:57:02] CNN-LSTM/s42 ep  5 | train 0.947 | val 0.934 loss 0.247 |  0.2s | GPU 65°C 82% 29.0W | CPU 92°C | fan 2681/2372 rpm
+[23:57:03] CNN-LSTM/s42 ep  6 | train 0.952 | val 0.939 loss 0.254 |  0.2s | GPU 65°C 82% 29.5W | CPU 92°C | fan 2719/2444 rpm
+[23:57:03] CNN-LSTM/s42 ep  7 | train 0.953 | val 0.934 loss 0.296 |  0.3s | GPU 65°C 85% 29.4W | CPU 92°C | fan 2698/2398 rpm
+[23:57:03] CNN-LSTM/s42 ep  8 | train 0.951 | val 0.880 loss 0.340 |  0.3s | GPU 65°C 85% 28.8W | CPU 91°C | fan 2708/2390 rpm
+[23:57:04] CNN-LSTM/s42 ep  9 | train 0.959 | val 0.916 loss 0.265 |  0.2s | GPU 65°C 85% 28.2W | CPU 91°C | fan 2695/2401 rpm
+[23:57:04] CNN-LSTM/s42 ep 10 | train 0.957 | val 0.910 loss 0.285 |  0.2s | GPU 65°C 55% 28.1W | CPU 90°C | fan 2739/2385 rpm
+[23:57:04] CNN-LSTM/s42 ep 11 | train 0.957 | val 0.915 loss 0.265 |  0.2s | GPU 65°C 91% 28.8W | CPU 90°C | fan 2678/2422 rpm
+[23:57:04] CNN-LSTM/s42 early stopping: 11-epoxa
+[23:57:04] main__CNN-LSTM__ch9__f1.0__s42: TEST aniqlik 0.8931, macro F1 0.8941
+[23:57:04] === main__CNN-LSTM__ch9__f1.0__s7: 57414 parametr, train 5922 namuna ===
+[23:57:05] CNN-LSTM/s7 ep  1 | train 0.729 | val 0.805 loss 0.497 |  0.2s | GPU 65°C 91% 27.4W | CPU 90°C | fan 2705/2374 rpm *
+[23:57:05] CNN-LSTM/s7 ep  2 | train 0.931 | val 0.880 loss 0.332 |  0.2s | GPU 65°C 91% 27.4W | CPU 89°C | fan 2671/2382 rpm *
+[23:57:05] CNN-LSTM/s7 ep  3 | train 0.944 | val 0.929 loss 0.279 |  0.2s | GPU 65°C 90% 26.8W | CPU 88°C | fan 2722/2403 rpm *
+[23:57:06] CNN-LSTM/s7 ep  4 | train 0.945 | val 0.912 loss 0.249 |  0.2s | GPU 65°C 90% 28.9W | CPU 88°C | fan 2691/2409 rpm *
+[23:57:06] CNN-LSTM/s7 ep  5 | train 0.952 | val 0.888 loss 0.338 |  0.2s | GPU 65°C 53% 28.5W | CPU 88°C | fan 2708/2393 rpm
+[23:57:06] CNN-LSTM/s7 ep  6 | train 0.955 | val 0.888 loss 0.351 |  0.2s | GPU 65°C 53% 29.5W | CPU 87°C | fan 2712/2409 rpm
+[23:57:06] CNN-LSTM/s7 ep  7 | train 0.955 | val 0.911 loss 0.284 |  0.2s | GPU 65°C 53% 29.5W | CPU 87°C | fan 2662/2401 rpm
+[23:57:07] CNN-LSTM/s7 ep  8 | train 0.959 | val 0.913 loss 0.265 |  0.2s | GPU 65°C 53% 29.5W | CPU 87°C | fan 2715/2361 rpm
+[23:57:07] CNN-LSTM/s7 ep  9 | train 0.958 | val 0.886 loss 0.389 |  0.2s | GPU 65°C 53% 29.6W | CPU 86°C | fan 2691/2403 rpm
+[23:57:07] CNN-LSTM/s7 ep 10 | train 0.959 | val 0.915 loss 0.279 |  0.2s | GPU 66°C 52% 29.3W | CPU 86°C | fan 2705/2401 rpm
+[23:57:08] CNN-LSTM/s7 ep 11 | train 0.963 | val 0.908 loss 0.284 |  0.2s | GPU 66°C 52% 29.6W | CPU 86°C | fan 2715/2390 rpm
+[23:57:08] CNN-LSTM/s7 ep 12 | train 0.964 | val 0.905 loss 0.283 |  0.3s | GPU 66°C 52% 29.4W | CPU 86°C | fan 2688/2433 rpm
+[23:57:08] CNN-LSTM/s7 early stopping: 12-epoxa
+[23:57:08] main__CNN-LSTM__ch9__f1.0__s7: TEST aniqlik 0.9186, macro F1 0.9198
+[23:57:08] === main__CNN-LSTM__ch9__f1.0__s2024: 57414 parametr, train 5922 namuna ===
+[23:57:08] CNN-LSTM/s2024 ep  1 | train 0.751 | val 0.890 loss 0.336 |  0.2s | GPU 65°C 11% 27.1W | CPU 87°C | fan 2698/2398 rpm *
+[23:57:09] CNN-LSTM/s2024 ep  2 | train 0.932 | val 0.904 loss 0.268 |  0.2s | GPU 65°C 89% 27.0W | CPU 87°C | fan 2702/2417 rpm *
+[23:57:09] CNN-LSTM/s2024 ep  3 | train 0.944 | val 0.912 loss 0.332 |  0.2s | GPU 66°C 89% 27.2W | CPU 87°C | fan 2702/2406 rpm
+[23:57:09] CNN-LSTM/s2024 ep  4 | train 0.946 | val 0.922 loss 0.235 |  0.2s | GPU 66°C 73% 29.1W | CPU 87°C | fan 2691/2351 rpm *
+[23:57:10] CNN-LSTM/s2024 ep  5 | train 0.952 | val 0.918 loss 0.248 |  0.2s | GPU 66°C 73% 29.6W | CPU 87°C | fan 2705/2372 rpm
+[23:57:10] CNN-LSTM/s2024 ep  6 | train 0.950 | val 0.921 loss 0.252 |  0.2s | GPU 66°C 62% 29.1W | CPU 87°C | fan 2688/2420 rpm
+[23:57:10] CNN-LSTM/s2024 ep  7 | train 0.955 | val 0.892 loss 0.285 |  0.2s | GPU 66°C 62% 29.2W | CPU 88°C | fan 2702/2403 rpm
+[23:57:10] CNN-LSTM/s2024 ep  8 | train 0.953 | val 0.885 loss 0.346 |  0.2s | GPU 66°C 62% 29.3W | CPU 89°C | fan 2698/2372 rpm
+[23:57:11] CNN-LSTM/s2024 ep  9 | train 0.957 | val 0.910 loss 0.280 |  0.2s | GPU 66°C 62% 29.4W | CPU 90°C | fan 2685/2409 rpm
+[23:57:11] CNN-LSTM/s2024 ep 10 | train 0.960 | val 0.917 loss 0.265 |  0.2s | GPU 66°C 62% 29.6W | CPU 91°C | fan 2715/2395 rpm
+[23:57:11] CNN-LSTM/s2024 ep 11 | train 0.960 | val 0.909 loss 0.267 |  0.3s | GPU 66°C 58% 29.8W | CPU 92°C | fan 2691/2406 rpm
+[23:57:12] CNN-LSTM/s2024 ep 12 | train 0.965 | val 0.897 loss 0.281 |  0.2s | GPU 66°C 58% 29.4W | CPU 92°C | fan 2719/2417 rpm
+[23:57:12] CNN-LSTM/s2024 early stopping: 12-epoxa
+[23:57:12] main__CNN-LSTM__ch9__f1.0__s2024: TEST aniqlik 0.9063, macro F1 0.9065
+[23:57:12] inferens CNN: GPU 0.36 ms, CPU 0.22 ms
+[23:57:12] inferens LSTM: GPU 0.27 ms, CPU 0.54 ms
+[23:57:12] inferens CNN-LSTM: GPU 0.39 ms, CPU 0.42 ms
+[23:57:12] 
+NATIJALAR JADVALI
+          Parametrlar Test aniqligi, %         Macro F1 Epoxa vaqti, s O‘qitish vaqti, s GPU xotira, MB  Inferens GPU, ms  Inferens CPU, ms
+model                                                                                                                                      
+CNN             49478     91.34 ± 0.65  0.9139 ± 0.0065           0.24               3.0          113.3              0.36              0.22
+LSTM            52870     89.15 ± 1.27  0.8918 ± 0.0125           0.25               5.0          425.8              0.27              0.54
+CNN-LSTM        57414     90.60 ± 1.27  0.9068 ± 0.0128           0.24               3.5          275.3              0.39              0.42
+[23:57:12] --- Qo'shimcha 1: GRU va LSTM ---
+[23:57:12] === gru__GRU__ch9__f1.0__s42: 39750 parametr, train 5922 namuna ===
+[23:57:13] GRU/s42 ep  1 | train 0.434 | val 0.585 loss 0.990 |  0.3s | GPU 65°C 58% 18.7W | CPU 93°C | fan 2681/2411 rpm *
+[23:57:13] GRU/s42 ep  2 | train 0.703 | val 0.849 loss 0.516 |  0.3s | GPU 65°C 58% 22.3W | CPU 92°C | fan 2665/2374 rpm *
+[23:57:14] GRU/s42 ep  3 | train 0.900 | val 0.895 loss 0.263 |  0.3s | GPU 66°C 58% 30.5W | CPU 93°C | fan 2715/2428 rpm *
+[23:57:14] GRU/s42 ep  4 | train 0.947 | val 0.896 loss 0.233 |  0.3s | GPU 66°C 64% 30.1W | CPU 93°C | fan 2695/2401 rpm *
+[23:57:14] GRU/s42 ep  5 | train 0.951 | val 0.929 loss 0.269 |  0.3s | GPU 66°C 64% 30.8W | CPU 94°C | fan 2695/2377 rpm
+[23:57:15] GRU/s42 ep  6 | train 0.952 | val 0.903 loss 0.270 |  0.3s | GPU 66°C 64% 30.7W | CPU 94°C | fan 2725/2393 rpm
+[23:57:15] GRU/s42 ep  7 | train 0.956 | val 0.929 loss 0.273 |  0.3s | GPU 66°C 64% 30.8W | CPU 93°C | fan 2705/2403 rpm
+[23:57:15] GRU/s42 ep  8 | train 0.954 | val 0.912 loss 0.345 |  0.3s | GPU 66°C 64% 30.5W | CPU 94°C | fan 2681/2406 rpm
+[23:57:16] GRU/s42 ep  9 | train 0.950 | val 0.936 loss 0.252 |  0.3s | GPU 66°C 64% 30.4W | CPU 94°C | fan 2702/2387 rpm
+[23:57:16] GRU/s42 ep 10 | train 0.958 | val 0.933 loss 0.275 |  0.3s | GPU 66°C 54% 30.7W | CPU 94°C | fan 2688/2377 rpm
+[23:57:16] GRU/s42 ep 11 | train 0.956 | val 0.928 loss 0.280 |  0.3s | GPU 66°C 54% 30.8W | CPU 94°C | fan 2712/2406 rpm
+[23:57:17] GRU/s42 ep 12 | train 0.957 | val 0.895 loss 0.314 |  0.3s | GPU 66°C 54% 30.8W | CPU 94°C | fan 2675/2395 rpm
+[23:57:17] GRU/s42 early stopping: 12-epoxa
+[23:57:17] gru__GRU__ch9__f1.0__s42: TEST aniqlik 0.8880, macro F1 0.8890
+[23:57:17] === gru__GRU__ch9__f1.0__s7: 39750 parametr, train 5922 namuna ===
+[23:57:17] GRU/s7 ep  1 | train 0.454 | val 0.634 loss 0.851 |  0.3s | GPU 66°C 54% 29.4W | CPU 94°C | fan 2705/2411 rpm *
+[23:57:17] GRU/s7 ep  2 | train 0.767 | val 0.910 loss 0.424 |  0.3s | GPU 66°C 54% 29.0W | CPU 93°C | fan 2675/2398 rpm *
+[23:57:18] GRU/s7 ep  3 | train 0.930 | val 0.893 loss 0.278 |  0.3s | GPU 66°C 54% 28.6W | CPU 93°C | fan 2725/2414 rpm *
+[23:57:18] GRU/s7 ep  4 | train 0.946 | val 0.924 loss 0.268 |  0.3s | GPU 66°C 54% 30.9W | CPU 92°C | fan 2688/2401 rpm *
+[23:57:18] GRU/s7 ep  5 | train 0.951 | val 0.931 loss 0.247 |  0.3s | GPU 67°C 52% 30.8W | CPU 92°C | fan 2708/2379 rpm *
+[23:57:19] GRU/s7 ep  6 | train 0.949 | val 0.931 loss 0.251 |  0.3s | GPU 66°C 91% 30.8W | CPU 91°C | fan 2722/2377 rpm
+[23:57:19] GRU/s7 ep  7 | train 0.948 | val 0.924 loss 0.294 |  0.3s | GPU 66°C 91% 31.0W | CPU 92°C | fan 2789/2420 rpm
+[23:57:19] GRU/s7 ep  8 | train 0.953 | val 0.925 loss 0.278 |  0.3s | GPU 66°C 54% 31.0W | CPU 91°C | fan 2867/2498 rpm
+[23:57:20] GRU/s7 ep  9 | train 0.956 | val 0.917 loss 0.283 |  0.3s | GPU 67°C 54% 31.0W | CPU 91°C | fan 2957/2570 rpm
+[23:57:20] GRU/s7 ep 10 | train 0.953 | val 0.881 loss 0.437 |  0.3s | GPU 66°C 54% 30.9W | CPU 91°C | fan 3049/2719 rpm
+[23:57:20] GRU/s7 ep 11 | train 0.952 | val 0.931 loss 0.290 |  0.3s | GPU 66°C 52% 30.7W | CPU 91°C | fan 3157/2732 rpm
+[23:57:21] GRU/s7 ep 12 | train 0.955 | val 0.924 loss 0.297 |  0.3s | GPU 67°C 90% 30.8W | CPU 92°C | fan 3232/2688 rpm
+[23:57:21] GRU/s7 ep 13 | train 0.955 | val 0.932 loss 0.316 |  0.3s | GPU 66°C 90% 31.1W | CPU 93°C | fan 3227/2678 rpm
+[23:57:21] GRU/s7 early stopping: 13-epoxa
+[23:57:21] gru__GRU__ch9__f1.0__s7: TEST aniqlik 0.8758, macro F1 0.8749
+[23:57:21] === gru__GRU__ch9__f1.0__s2024: 39750 parametr, train 5922 namuna ===
+[23:57:22] GRU/s2024 ep  1 | train 0.467 | val 0.659 loss 0.850 |  0.3s | GPU 66°C 32% 29.3W | CPU 95°C | fan 3189/2708 rpm *
+[23:57:22] GRU/s2024 ep  2 | train 0.701 | val 0.833 loss 0.500 |  0.3s | GPU 66°C 32% 29.3W | CPU 96°C | fan 3208/2685 rpm *
+[23:57:22] GRU/s2024 ep  3 | train 0.889 | val 0.931 loss 0.273 |  0.3s | GPU 67°C 32% 28.7W | CPU 96°C | fan 3189/2688 rpm *
+[23:57:23] GRU/s2024 ep  4 | train 0.945 | val 0.921 loss 0.268 |  0.3s | GPU 67°C 32% 30.8W | CPU 96°C | fan 3213/2712 rpm *
+[23:57:23] GRU/s2024 ep  5 | train 0.949 | val 0.904 loss 0.297 |  0.3s | GPU 67°C 32% 30.9W | CPU 96°C | fan 3203/2702 rpm
+[23:57:23] GRU/s2024 ep  6 | train 0.952 | val 0.911 loss 0.347 |  0.3s | GPU 67°C 32% 30.9W | CPU 96°C | fan 3166/2642 rpm
+[23:57:24] GRU/s2024 ep  7 | train 0.952 | val 0.934 loss 0.231 |  0.3s | GPU 67°C 32% 30.9W | CPU 96°C | fan 3208/2712 rpm *
+[23:57:24] GRU/s2024 ep  8 | train 0.951 | val 0.931 loss 0.260 |  0.3s | GPU 67°C 55% 30.9W | CPU 95°C | fan 3194/2702 rpm
+[23:57:24] GRU/s2024 ep  9 | train 0.952 | val 0.942 loss 0.263 |  0.3s | GPU 67°C 55% 30.7W | CPU 95°C | fan 3213/2681 rpm
+[23:57:25] GRU/s2024 ep 10 | train 0.956 | val 0.943 loss 0.247 |  0.3s | GPU 66°C 55% 30.9W | CPU 94°C | fan 3208/2698 rpm
+[23:57:25] GRU/s2024 ep 11 | train 0.957 | val 0.945 loss 0.248 |  0.3s | GPU 67°C 55% 30.8W | CPU 95°C | fan 3213/2739 rpm
+[23:57:25] GRU/s2024 ep 12 | train 0.955 | val 0.914 loss 0.241 |  0.3s | GPU 67°C 55% 30.8W | CPU 95°C | fan 3213/2685 rpm
+[23:57:26] GRU/s2024 ep 13 | train 0.956 | val 0.946 loss 0.242 |  0.3s | GPU 67°C 55% 30.8W | CPU 96°C | fan 3185/2705 rpm
+[23:57:26] GRU/s2024 ep 14 | train 0.956 | val 0.942 loss 0.252 |  0.3s | GPU 67°C 52% 30.8W | CPU 96°C | fan 3199/2715 rpm
+[23:57:26] GRU/s2024 ep 15 | train 0.958 | val 0.938 loss 0.276 |  0.3s | GPU 67°C 52% 30.6W | CPU 96°C | fan 3203/2715 rpm
+[23:57:26] GRU/s2024 early stopping: 15-epoxa
+[23:57:26] gru__GRU__ch9__f1.0__s2024: TEST aniqlik 0.8996, macro F1 0.9008
+[23:57:26] --- Qo'shimcha 2: faqat akselerometr (6 kanal) ---
+[23:57:26] === acc6__CNN__ch6__f1.0__s42: 48518 parametr, train 5922 namuna ===
+[23:57:27] CNN/s42 ep  1 | train 0.870 | val 0.922 loss 0.305 |  0.2s | GPU 66°C 52% 28.8W | CPU 96°C | fan 3194/2668 rpm *
+[23:57:27] CNN/s42 ep  2 | train 0.948 | val 0.818 loss 0.406 |  0.2s | GPU 66°C 78% 28.8W | CPU 96°C | fan 3227/2702 rpm
+[23:57:27] CNN/s42 ep  3 | train 0.953 | val 0.938 loss 0.305 |  0.2s | GPU 66°C 92% 28.1W | CPU 95°C | fan 3189/2675 rpm *
+[23:57:27] CNN/s42 ep  4 | train 0.954 | val 0.913 loss 0.352 |  0.2s | GPU 66°C 92% 29.1W | CPU 95°C | fan 3170/2736 rpm
+[23:57:28] CNN/s42 ep  5 | train 0.956 | val 0.907 loss 0.346 |  0.2s | GPU 67°C 89% 28.5W | CPU 94°C | fan 3208/2708 rpm
+[23:57:28] CNN/s42 ep  6 | train 0.956 | val 0.894 loss 0.408 |  0.2s | GPU 66°C 89% 28.5W | CPU 93°C | fan 3170/2678 rpm
+[23:57:28] CNN/s42 ep  7 | train 0.957 | val 0.885 loss 0.440 |  0.2s | GPU 66°C 51% 28.8W | CPU 92°C | fan 3189/2702 rpm
+[23:57:29] CNN/s42 ep  8 | train 0.958 | val 0.897 loss 0.444 |  0.2s | GPU 66°C 51% 28.3W | CPU 92°C | fan 3242/2702 rpm
+[23:57:29] CNN/s42 ep  9 | train 0.963 | val 0.883 loss 0.485 |  0.2s | GPU 66°C 91% 27.8W | CPU 91°C | fan 3199/2681 rpm
+[23:57:29] CNN/s42 ep 10 | train 0.964 | val 0.855 loss 0.556 |  0.2s | GPU 66°C 92% 28.4W | CPU 90°C | fan 3218/2702 rpm
+[23:57:30] CNN/s42 ep 11 | train 0.964 | val 0.871 loss 0.493 |  0.2s | GPU 66°C 92% 28.5W | CPU 90°C | fan 3166/2698 rpm
+[23:57:30] CNN/s42 early stopping: 11-epoxa
+[23:57:30] acc6__CNN__ch6__f1.0__s42: TEST aniqlik 0.9019, macro F1 0.9027
+[23:57:30] === acc6__CNN__ch6__f1.0__s7: 48518 parametr, train 5922 namuna ===
+[23:57:30] CNN/s7 ep  1 | train 0.871 | val 0.922 loss 0.325 |  0.2s | GPU 66°C 30% 27.9W | CPU 90°C | fan 3218/2712 rpm *
+[23:57:30] CNN/s7 ep  2 | train 0.942 | val 0.917 loss 0.289 |  0.2s | GPU 66°C 30% 27.9W | CPU 89°C | fan 3223/2695 rpm *
+[23:57:30] CNN/s7 ep  3 | train 0.953 | val 0.949 loss 0.295 |  0.2s | GPU 66°C 30% 27.8W | CPU 89°C | fan 3157/2712 rpm
+[23:57:31] CNN/s7 ep  4 | train 0.948 | val 0.911 loss 0.336 |  0.2s | GPU 66°C 85% 28.2W | CPU 88°C | fan 3218/2691 rpm
+[23:57:31] CNN/s7 ep  5 | train 0.955 | val 0.915 loss 0.377 |  0.2s | GPU 66°C 85% 28.9W | CPU 88°C | fan 3218/2688 rpm
+[23:57:31] CNN/s7 ep  6 | train 0.956 | val 0.903 loss 0.428 |  0.2s | GPU 66°C 85% 28.8W | CPU 88°C | fan 3203/2702 rpm
+[23:57:32] CNN/s7 ep  7 | train 0.961 | val 0.905 loss 0.436 |  0.2s | GPU 66°C 85% 29.1W | CPU 89°C | fan 3185/2708 rpm
+[23:57:32] CNN/s7 ep  8 | train 0.964 | val 0.900 loss 0.410 |  0.2s | GPU 66°C 88% 29.0W | CPU 89°C | fan 3203/2681 rpm
+[23:57:32] CNN/s7 ep  9 | train 0.963 | val 0.894 loss 0.473 |  0.2s | GPU 67°C 88% 28.6W | CPU 90°C | fan 3203/2691 rpm
+[23:57:32] CNN/s7 ep 10 | train 0.962 | val 0.882 loss 0.466 |  0.2s | GPU 66°C 88% 28.6W | CPU 90°C | fan 3175/2722 rpm
+[23:57:32] CNN/s7 early stopping: 10-epoxa
+[23:57:32] acc6__CNN__ch6__f1.0__s7: TEST aniqlik 0.9118, macro F1 0.9131
+[23:57:33] === acc6__CNN__ch6__f1.0__s2024: 48518 parametr, train 5922 namuna ===
+[23:57:33] CNN/s2024 ep  1 | train 0.854 | val 0.890 loss 0.335 |  0.3s | GPU 66°C 19% 26.5W | CPU 90°C | fan 3218/2695 rpm *
+[23:57:33] CNN/s2024 ep  2 | train 0.945 | val 0.859 loss 0.407 |  0.2s | GPU 66°C 92% 26.6W | CPU 90°C | fan 3189/2708 rpm
+[23:57:34] CNN/s2024 ep  3 | train 0.949 | val 0.937 loss 0.309 |  0.2s | GPU 66°C 92% 26.3W | CPU 90°C | fan 3203/2671 rpm *
+[23:57:34] CNN/s2024 ep  4 | train 0.954 | val 0.899 loss 0.339 |  0.2s | GPU 66°C 57% 27.7W | CPU 91°C | fan 3180/2715 rpm
+[23:57:34] CNN/s2024 ep  5 | train 0.958 | val 0.917 loss 0.365 |  0.2s | GPU 66°C 57% 28.4W | CPU 91°C | fan 3203/2655 rpm
+[23:57:34] CNN/s2024 ep  6 | train 0.959 | val 0.932 loss 0.383 |  0.2s | GPU 67°C 53% 28.4W | CPU 91°C | fan 3185/2729 rpm
+[23:57:35] CNN/s2024 ep  7 | train 0.958 | val 0.910 loss 0.422 |  0.2s | GPU 67°C 53% 28.6W | CPU 91°C | fan 3227/2712 rpm
+[23:57:35] CNN/s2024 ep  8 | train 0.958 | val 0.904 loss 0.396 |  0.2s | GPU 66°C 53% 28.9W | CPU 92°C | fan 3170/2691 rpm
+[23:57:35] CNN/s2024 ep  9 | train 0.959 | val 0.912 loss 0.401 |  0.2s | GPU 66°C 53% 29.1W | CPU 92°C | fan 3213/2712 rpm
+[23:57:35] CNN/s2024 ep 10 | train 0.963 | val 0.908 loss 0.431 |  0.2s | GPU 66°C 53% 28.5W | CPU 92°C | fan 3203/2695 rpm
+[23:57:36] CNN/s2024 ep 11 | train 0.960 | val 0.912 loss 0.422 |  0.2s | GPU 67°C 79% 28.7W | CPU 92°C | fan 3170/2708 rpm
+[23:57:36] CNN/s2024 early stopping: 11-epoxa
+[23:57:36] acc6__CNN__ch6__f1.0__s2024: TEST aniqlik 0.8996, macro F1 0.9002
+[23:57:36] === acc6__LSTM__ch6__f1.0__s42: 52102 parametr, train 5922 namuna ===
+[23:57:36] LSTM/s42 ep  1 | train 0.424 | val 0.688 loss 0.991 |  0.2s | GPU 67°C 79% 28.8W | CPU 93°C | fan 3213/2736 rpm *
+[23:57:36] LSTM/s42 ep  2 | train 0.704 | val 0.814 loss 0.547 |  0.2s | GPU 67°C 79% 29.7W | CPU 94°C | fan 3276/2807 rpm *
+[23:57:37] LSTM/s42 ep  3 | train 0.874 | val 0.845 loss 0.377 |  0.2s | GPU 67°C 75% 30.9W | CPU 94°C | fan 3348/2875 rpm *
+[23:57:37] LSTM/s42 ep  4 | train 0.903 | val 0.889 loss 0.381 |  0.2s | GPU 67°C 75% 33.1W | CPU 95°C | fan 3461/2965 rpm
+[23:57:37] LSTM/s42 ep  5 | train 0.908 | val 0.832 loss 0.487 |  0.2s | GPU 67°C 75% 33.2W | CPU 95°C | fan 3529/3028 rpm
+[23:57:38] LSTM/s42 ep  6 | train 0.929 | val 0.871 loss 0.464 |  0.2s | GPU 67°C 75% 33.3W | CPU 95°C | fan 3587/3111 rpm
+[23:57:38] LSTM/s42 ep  7 | train 0.942 | val 0.899 loss 0.440 |  0.2s | GPU 67°C 75% 33.4W | CPU 95°C | fan 3717/3227 rpm
+[23:57:38] LSTM/s42 ep  8 | train 0.937 | val 0.846 loss 0.421 |  0.2s | GPU 67°C 54% 33.4W | CPU 95°C | fan 3802/3322 rpm
+[23:57:39] LSTM/s42 ep  9 | train 0.948 | val 0.864 loss 0.419 |  0.2s | GPU 67°C 54% 33.3W | CPU 94°C | fan 3871/3390 rpm
+[23:57:39] LSTM/s42 ep 10 | train 0.952 | val 0.857 loss 0.428 |  0.2s | GPU 67°C 90% 32.6W | CPU 94°C | fan 3956/3472 rpm
+[23:57:39] LSTM/s42 ep 11 | train 0.953 | val 0.878 loss 0.349 |  0.2s | GPU 68°C 90% 32.8W | CPU 95°C | fan 4037/3575 rpm *
+[23:57:40] LSTM/s42 ep 12 | train 0.954 | val 0.864 loss 0.443 |  0.2s | GPU 67°C 90% 32.7W | CPU 95°C | fan 4122/3673 rpm
+[23:57:40] LSTM/s42 ep 13 | train 0.951 | val 0.880 loss 0.386 |  0.2s | GPU 67°C 51% 33.5W | CPU 94°C | fan 4203/3750 rpm
+[23:57:40] LSTM/s42 ep 14 | train 0.957 | val 0.857 loss 0.485 |  0.2s | GPU 67°C 51% 33.3W | CPU 94°C | fan 4278/3809 rpm
+[23:57:40] LSTM/s42 ep 15 | train 0.956 | val 0.871 loss 0.483 |  0.2s | GPU 67°C 51% 33.3W | CPU 93°C | fan 4356/3906 rpm
+[23:57:41] LSTM/s42 ep 16 | train 0.958 | val 0.901 loss 0.420 |  0.2s | GPU 67°C 83% 33.3W | CPU 92°C | fan 4427/3978 rpm
+[23:57:41] LSTM/s42 ep 17 | train 0.960 | val 0.879 loss 0.432 |  0.2s | GPU 67°C 83% 33.3W | CPU 92°C | fan 4510/4076 rpm
+[23:57:41] LSTM/s42 ep 18 | train 0.962 | val 0.882 loss 0.424 |  0.3s | GPU 67°C 83% 32.7W | CPU 92°C | fan 4597/4114 rpm
+[23:57:42] LSTM/s42 ep 19 | train 0.962 | val 0.866 loss 0.504 |  0.2s | GPU 67°C 83% 33.0W | CPU 91°C | fan 4677/4211 rpm
+[23:57:42] LSTM/s42 early stopping: 19-epoxa
+[23:57:42] acc6__LSTM__ch6__f1.0__s42: TEST aniqlik 0.9023, macro F1 0.9024
+[23:57:42] === acc6__LSTM__ch6__f1.0__s7: 52102 parametr, train 5922 namuna ===
+[23:57:42] LSTM/s7 ep  1 | train 0.461 | val 0.603 loss 0.855 |  0.2s | GPU 67°C 83% 31.6W | CPU 91°C | fan 4781/4338 rpm *
+[23:57:42] LSTM/s7 ep  2 | train 0.666 | val 0.702 loss 0.742 |  0.2s | GPU 67°C 91% 31.7W | CPU 91°C | fan 4856/4409 rpm *
+[23:57:43] LSTM/s7 ep  3 | train 0.789 | val 0.795 loss 0.546 |  0.2s | GPU 67°C 91% 31.7W | CPU 91°C | fan 4922/4473 rpm *
+[23:57:43] LSTM/s7 ep  4 | train 0.881 | val 0.842 loss 0.519 |  0.2s | GPU 67°C 91% 33.3W | CPU 92°C | fan 4991/4568 rpm *
+[23:57:43] LSTM/s7 ep  5 | train 0.909 | val 0.785 loss 0.660 |  0.2s | GPU 67°C 91% 33.0W | CPU 93°C | fan 5061/4647 rpm
+[23:57:44] LSTM/s7 ep  6 | train 0.924 | val 0.824 loss 0.681 |  0.2s | GPU 67°C 91% 33.3W | CPU 94°C | fan 5146/4687 rpm
+[23:57:44] LSTM/s7 ep  7 | train 0.928 | val 0.873 loss 0.527 |  0.2s | GPU 67°C 91% 33.2W | CPU 94°C | fan 5195/4759 rpm
+[23:57:44] LSTM/s7 ep  8 | train 0.937 | val 0.818 loss 0.672 |  0.2s | GPU 67°C 90% 33.3W | CPU 94°C | fan 5259/4813 rpm
+[23:57:45] LSTM/s7 ep  9 | train 0.940 | val 0.829 loss 0.555 |  0.2s | GPU 67°C 90% 33.0W | CPU 93°C | fan 5324/4889 rpm
+[23:57:45] LSTM/s7 ep 10 | train 0.951 | val 0.852 loss 0.628 |  0.2s | GPU 67°C 53% 33.3W | CPU 94°C | fan 5390/4979 rpm
+[23:57:45] LSTM/s7 ep 11 | train 0.953 | val 0.806 loss 0.815 |  0.2s | GPU 67°C 89% 33.3W | CPU 94°C | fan 5417/5037 rpm
+[23:57:45] LSTM/s7 ep 12 | train 0.953 | val 0.838 loss 0.563 |  0.2s | GPU 67°C 89% 33.2W | CPU 94°C | fan 5390/5109 rpm
+[23:57:45] LSTM/s7 early stopping: 12-epoxa
+[23:57:46] acc6__LSTM__ch6__f1.0__s7: TEST aniqlik 0.8331, macro F1 0.8316
+[23:57:46] === acc6__LSTM__ch6__f1.0__s2024: 52102 parametr, train 5922 namuna ===
+[23:57:46] LSTM/s2024 ep  1 | train 0.452 | val 0.619 loss 0.870 |  0.2s | GPU 66°C 29% 31.6W | CPU 94°C | fan 5390/5195 rpm *
+[23:57:46] LSTM/s2024 ep  2 | train 0.773 | val 0.778 loss 0.614 |  0.2s | GPU 66°C 29% 31.3W | CPU 95°C | fan 5390/5233 rpm *
+[23:57:46] LSTM/s2024 ep  3 | train 0.865 | val 0.762 loss 0.651 |  0.2s | GPU 66°C 29% 31.4W | CPU 95°C | fan 5390/5195 rpm
+[23:57:47] LSTM/s2024 ep  4 | train 0.911 | val 0.855 loss 0.465 |  0.2s | GPU 66°C 65% 32.8W | CPU 95°C | fan 5417/5208 rpm *
+[23:57:47] LSTM/s2024 ep  5 | train 0.922 | val 0.804 loss 0.623 |  0.2s | GPU 66°C 65% 33.2W | CPU 94°C | fan 5377/5195 rpm
+[23:57:47] LSTM/s2024 ep  6 | train 0.936 | val 0.857 loss 0.663 |  0.2s | GPU 66°C 65% 33.3W | CPU 94°C | fan 5417/5208 rpm
+[23:57:48] LSTM/s2024 ep  7 | train 0.943 | val 0.810 loss 0.670 |  0.3s | GPU 66°C 65% 33.2W | CPU 94°C | fan 5377/5195 rpm
+[23:57:48] LSTM/s2024 ep  8 | train 0.947 | val 0.880 loss 0.555 |  0.2s | GPU 66°C 65% 32.5W | CPU 93°C | fan 5417/5220 rpm
+[23:57:48] LSTM/s2024 ep  9 | train 0.950 | val 0.843 loss 0.672 |  0.2s | GPU 66°C 58% 32.2W | CPU 92°C | fan 5390/5208 rpm
+[23:57:49] LSTM/s2024 ep 10 | train 0.956 | val 0.893 loss 0.365 |  0.2s | GPU 66°C 58% 32.7W | CPU 92°C | fan 5404/5195 rpm *
+[23:57:49] LSTM/s2024 ep 11 | train 0.955 | val 0.869 loss 0.412 |  0.2s | GPU 66°C 58% 32.7W | CPU 92°C | fan 5377/5208 rpm
+[23:57:49] LSTM/s2024 ep 12 | train 0.960 | val 0.850 loss 0.399 |  0.2s | GPU 66°C 74% 32.2W | CPU 92°C | fan 5390/5195 rpm
+[23:57:50] LSTM/s2024 ep 13 | train 0.962 | val 0.816 loss 0.725 |  0.2s | GPU 66°C 74% 32.2W | CPU 92°C | fan 5417/5208 rpm
+[23:57:50] LSTM/s2024 ep 14 | train 0.956 | val 0.865 loss 0.533 |  0.2s | GPU 66°C 74% 33.0W | CPU 92°C | fan 5390/5208 rpm
+[23:57:50] LSTM/s2024 ep 15 | train 0.957 | val 0.841 loss 0.630 |  0.2s | GPU 66°C 74% 33.1W | CPU 92°C | fan 5377/5183 rpm
+[23:57:51] LSTM/s2024 ep 16 | train 0.967 | val 0.801 loss 0.864 |  0.2s | GPU 66°C 74% 33.2W | CPU 91°C | fan 5390/5208 rpm
+[23:57:51] LSTM/s2024 ep 17 | train 0.968 | val 0.816 loss 0.801 |  0.2s | GPU 66°C 54% 33.2W | CPU 91°C | fan 5390/5170 rpm
+[23:57:51] LSTM/s2024 ep 18 | train 0.969 | val 0.797 loss 0.808 |  0.2s | GPU 66°C 54% 33.2W | CPU 90°C | fan 5390/5195 rpm
+[23:57:51] LSTM/s2024 early stopping: 18-epoxa
+[23:57:51] acc6__LSTM__ch6__f1.0__s2024: TEST aniqlik 0.8768, macro F1 0.8766
+[23:57:51] === acc6__CNN-LSTM__ch6__f1.0__s42: 56454 parametr, train 5922 namuna ===
+[23:57:52] CNN-LSTM/s42 ep  1 | train 0.758 | val 0.888 loss 0.349 |  0.2s | GPU 65°C 91% 30.7W | CPU 90°C | fan 5390/5195 rpm *
+[23:57:52] CNN-LSTM/s42 ep  2 | train 0.931 | val 0.882 loss 0.307 |  0.2s | GPU 65°C 52% 29.7W | CPU 89°C | fan 5390/5208 rpm *
+[23:57:52] CNN-LSTM/s42 ep  3 | train 0.941 | val 0.948 loss 0.219 |  0.2s | GPU 65°C 52% 28.5W | CPU 89°C | fan 5431/5208 rpm *
+[23:57:52] CNN-LSTM/s42 ep  4 | train 0.944 | val 0.934 loss 0.244 |  0.2s | GPU 65°C 80% 28.5W | CPU 88°C | fan 5404/5183 rpm
+[23:57:53] CNN-LSTM/s42 ep  5 | train 0.953 | val 0.873 loss 0.349 |  0.2s | GPU 65°C 80% 28.8W | CPU 88°C | fan 5404/5208 rpm
+[23:57:53] CNN-LSTM/s42 ep  6 | train 0.950 | val 0.872 loss 0.407 |  0.2s | GPU 64°C 80% 29.4W | CPU 88°C | fan 5377/5208 rpm
+[23:57:53] CNN-LSTM/s42 ep  7 | train 0.953 | val 0.910 loss 0.301 |  0.2s | GPU 65°C 93% 29.0W | CPU 88°C | fan 5390/5195 rpm
+[23:57:54] CNN-LSTM/s42 ep  8 | train 0.950 | val 0.906 loss 0.260 |  0.2s | GPU 64°C 93% 29.2W | CPU 89°C | fan 5377/5195 rpm
+[23:57:54] CNN-LSTM/s42 ep  9 | train 0.957 | val 0.899 loss 0.360 |  0.2s | GPU 65°C 93% 29.4W | CPU 89°C | fan 5404/5195 rpm
+[23:57:54] CNN-LSTM/s42 ep 10 | train 0.958 | val 0.911 loss 0.264 |  0.2s | GPU 64°C 93% 29.6W | CPU 89°C | fan 5404/5183 rpm
+[23:57:54] CNN-LSTM/s42 ep 11 | train 0.954 | val 0.885 loss 0.389 |  0.2s | GPU 64°C 93% 29.5W | CPU 88°C | fan 5377/5208 rpm
+[23:57:54] CNN-LSTM/s42 early stopping: 11-epoxa
+[23:57:54] acc6__CNN-LSTM__ch6__f1.0__s42: TEST aniqlik 0.8860, macro F1 0.8877
+[23:57:55] === acc6__CNN-LSTM__ch6__f1.0__s7: 56454 parametr, train 5922 namuna ===
+[23:57:55] CNN-LSTM/s7 ep  1 | train 0.777 | val 0.878 loss 0.398 |  0.2s | GPU 64°C 93% 28.2W | CPU 89°C | fan 5431/5195 rpm *
+[23:57:55] CNN-LSTM/s7 ep  2 | train 0.922 | val 0.859 loss 0.347 |  0.2s | GPU 64°C 93% 27.9W | CPU 89°C | fan 5404/5195 rpm *
+[23:57:55] CNN-LSTM/s7 ep  3 | train 0.939 | val 0.943 loss 0.247 |  0.2s | GPU 64°C 81% 28.1W | CPU 90°C | fan 5404/5208 rpm *
+[23:57:56] CNN-LSTM/s7 ep  4 | train 0.934 | val 0.945 loss 0.241 |  0.2s | GPU 64°C 93% 28.6W | CPU 90°C | fan 5390/5195 rpm *
+[23:57:56] CNN-LSTM/s7 ep  5 | train 0.948 | val 0.923 loss 0.283 |  0.2s | GPU 64°C 93% 28.8W | CPU 89°C | fan 5390/5208 rpm
+[23:57:56] CNN-LSTM/s7 ep  6 | train 0.948 | val 0.902 loss 0.288 |  0.2s | GPU 64°C 92% 29.3W | CPU 88°C | fan 5431/5195 rpm
+[23:57:57] CNN-LSTM/s7 ep  7 | train 0.956 | val 0.891 loss 0.312 |  0.2s | GPU 64°C 92% 29.1W | CPU 88°C | fan 5390/5208 rpm
+[23:57:57] CNN-LSTM/s7 ep  8 | train 0.958 | val 0.921 loss 0.260 |  0.2s | GPU 64°C 53% 29.3W | CPU 87°C | fan 5390/5208 rpm
+[23:57:57] CNN-LSTM/s7 ep  9 | train 0.950 | val 0.916 loss 0.279 |  0.2s | GPU 64°C 53% 29.2W | CPU 87°C | fan 5377/5183 rpm
+[23:57:57] CNN-LSTM/s7 ep 10 | train 0.961 | val 0.902 loss 0.304 |  0.2s | GPU 64°C 93% 29.1W | CPU 88°C | fan 5404/5195 rpm
+[23:57:58] CNN-LSTM/s7 ep 11 | train 0.960 | val 0.913 loss 0.291 |  0.2s | GPU 64°C 92% 29.2W | CPU 87°C | fan 5390/5208 rpm
+[23:57:58] CNN-LSTM/s7 ep 12 | train 0.962 | val 0.910 loss 0.259 |  0.2s | GPU 64°C 92% 28.8W | CPU 86°C | fan 5390/5195 rpm
+[23:57:58] CNN-LSTM/s7 early stopping: 12-epoxa
+[23:57:58] acc6__CNN-LSTM__ch6__f1.0__s7: TEST aniqlik 0.9067, macro F1 0.9071
+[23:57:58] === acc6__CNN-LSTM__ch6__f1.0__s2024: 56454 parametr, train 5922 namuna ===
+[23:57:58] CNN-LSTM/s2024 ep  1 | train 0.765 | val 0.890 loss 0.367 |  0.2s | GPU 63°C 46% 27.4W | CPU 86°C | fan 5404/5208 rpm *
+[23:57:59] CNN-LSTM/s2024 ep  2 | train 0.910 | val 0.870 loss 0.353 |  0.2s | GPU 63°C 46% 26.8W | CPU 86°C | fan 5404/5195 rpm *
+[23:57:59] CNN-LSTM/s2024 ep  3 | train 0.935 | val 0.918 loss 0.352 |  0.2s | GPU 64°C 46% 27.4W | CPU 86°C | fan 5363/5195 rpm *
+[23:57:59] CNN-LSTM/s2024 ep  4 | train 0.942 | val 0.946 loss 0.230 |  0.2s | GPU 63°C 52% 28.8W | CPU 85°C | fan 5390/5195 rpm *
+[23:58:00] CNN-LSTM/s2024 ep  5 | train 0.953 | val 0.874 loss 0.367 |  0.2s | GPU 63°C 52% 29.3W | CPU 85°C | fan 5431/5208 rpm
+[23:58:00] CNN-LSTM/s2024 ep  6 | train 0.947 | val 0.943 loss 0.286 |  0.2s | GPU 63°C 52% 29.1W | CPU 85°C | fan 5390/5220 rpm
+[23:58:00] CNN-LSTM/s2024 ep  7 | train 0.952 | val 0.910 loss 0.285 |  0.2s | GPU 63°C 52% 28.9W | CPU 85°C | fan 5417/5195 rpm
+[23:58:00] CNN-LSTM/s2024 ep  8 | train 0.951 | val 0.911 loss 0.249 |  0.2s | GPU 63°C 52% 29.0W | CPU 84°C | fan 5390/5220 rpm
+[23:58:01] CNN-LSTM/s2024 ep  9 | train 0.953 | val 0.920 loss 0.257 |  0.2s | GPU 63°C 70% 28.6W | CPU 84°C | fan 5390/5220 rpm
+[23:58:01] CNN-LSTM/s2024 ep 10 | train 0.958 | val 0.913 loss 0.282 |  0.2s | GPU 63°C 70% 29.1W | CPU 84°C | fan 5404/5208 rpm
+[23:58:01] CNN-LSTM/s2024 ep 11 | train 0.958 | val 0.920 loss 0.254 |  0.2s | GPU 63°C 56% 29.1W | CPU 84°C | fan 5390/5195 rpm
+[23:58:02] CNN-LSTM/s2024 ep 12 | train 0.960 | val 0.917 loss 0.310 |  0.2s | GPU 63°C 92% 28.8W | CPU 84°C | fan 5390/5208 rpm
+[23:58:02] CNN-LSTM/s2024 early stopping: 12-epoxa
+[23:58:02] acc6__CNN-LSTM__ch6__f1.0__s2024: TEST aniqlik 0.8877, macro F1 0.8869
+[23:58:02] --- Qo'shimcha 3: shovqinga chidamlilik ---
+[23:58:04] Shovqin tajribasi:
+sigma       0.00    0.10    0.20    0.30    0.50    0.75    1.00
+model                                                           
+CNN       0.9134  0.9115  0.9104  0.9094  0.8412  0.6299  0.5675
+CNN-LSTM  0.9060  0.9067  0.9048  0.9024  0.8179  0.6391  0.5482
+LSTM      0.8915  0.8906  0.8866  0.8807  0.8665  0.8281  0.7662
+[23:58:04] --- Qo'shimcha 4: ma'lumot hajmi (25%, 50%) ---
+[23:58:04] === frac__CNN__ch9__f0.25__s42: 49478 parametr, train 1480 namuna ===
+[23:58:04] CNN/s42 ep  1 | train 0.712 | val 0.824 loss 0.696 |  0.1s | GPU 62°C 91% 30.9W | CPU 96°C | fan 5417/5183 rpm *
+[23:58:04] CNN/s42 ep  2 | train 0.928 | val 0.901 loss 0.370 |  0.1s | GPU 62°C 91% 29.5W | CPU 95°C | fan 5404/5183 rpm *
+[23:58:05] CNN/s42 ep  3 | train 0.936 | val 0.950 loss 0.289 |  0.1s | GPU 62°C 91% 28.8W | CPU 94°C | fan 5390/5183 rpm *
+[23:58:05] CNN/s42 ep  4 | train 0.936 | val 0.929 loss 0.288 |  0.1s | GPU 62°C 91% 27.9W | CPU 94°C | fan 5417/5195 rpm *
+[23:58:05] CNN/s42 ep  5 | train 0.939 | val 0.944 loss 0.273 |  0.1s | GPU 62°C 91% 27.1W | CPU 93°C | fan 5404/5220 rpm *
+[23:58:05] CNN/s42 ep  6 | train 0.948 | val 0.943 loss 0.248 |  0.1s | GPU 62°C 91% 25.9W | CPU 93°C | fan 5390/5208 rpm *
+[23:58:05] CNN/s42 ep  7 | train 0.951 | val 0.937 loss 0.262 |  0.1s | GPU 62°C 91% 25.4W | CPU 92°C | fan 5390/5195 rpm
+[23:58:05] CNN/s42 ep  8 | train 0.947 | val 0.934 loss 0.281 |  0.1s | GPU 62°C 91% 24.6W | CPU 92°C | fan 5404/5195 rpm
+[23:58:05] CNN/s42 ep  9 | train 0.948 | val 0.920 loss 0.259 |  0.1s | GPU 62°C 52% 23.4W | CPU 91°C | fan 5417/5208 rpm
+[23:58:05] CNN/s42 ep 10 | train 0.949 | val 0.920 loss 0.269 |  0.1s | GPU 62°C 52% 23.8W | CPU 91°C | fan 5417/5195 rpm
+[23:58:05] CNN/s42 ep 11 | train 0.950 | val 0.932 loss 0.285 |  0.1s | GPU 62°C 52% 24.0W | CPU 90°C | fan 5377/5220 rpm
+[23:58:06] CNN/s42 ep 12 | train 0.953 | val 0.934 loss 0.302 |  0.1s | GPU 62°C 52% 24.3W | CPU 90°C | fan 5390/5195 rpm
+[23:58:06] CNN/s42 ep 13 | train 0.947 | val 0.924 loss 0.294 |  0.1s | GPU 62°C 66% 24.3W | CPU 89°C | fan 5404/5220 rpm
+[23:58:06] CNN/s42 ep 14 | train 0.949 | val 0.917 loss 0.295 |  0.1s | GPU 62°C 66% 24.2W | CPU 89°C | fan 5417/5220 rpm
+[23:58:06] CNN/s42 early stopping: 14-epoxa
+[23:58:06] frac__CNN__ch9__f0.25__s42: TEST aniqlik 0.8935, macro F1 0.8938
+[23:58:06] === frac__CNN__ch9__f0.25__s7: 49478 parametr, train 1480 namuna ===
+[23:58:06] CNN/s7 ep  1 | train 0.705 | val 0.849 loss 0.642 |  0.1s | GPU 62°C 66% 23.0W | CPU 89°C | fan 5390/5208 rpm *
+[23:58:06] CNN/s7 ep  2 | train 0.913 | val 0.889 loss 0.386 |  0.1s | GPU 61°C 66% 23.0W | CPU 88°C | fan 5390/5195 rpm *
+[23:58:06] CNN/s7 ep  3 | train 0.936 | val 0.901 loss 0.333 |  0.1s | GPU 62°C 66% 23.9W | CPU 88°C | fan 5404/5183 rpm *
+[23:58:06] CNN/s7 ep  4 | train 0.936 | val 0.937 loss 0.269 |  0.1s | GPU 61°C 66% 24.1W | CPU 88°C | fan 5390/5183 rpm *
+[23:58:07] CNN/s7 ep  5 | train 0.941 | val 0.938 loss 0.267 |  0.1s | GPU 62°C 66% 23.9W | CPU 88°C | fan 5404/5220 rpm *
+[23:58:07] CNN/s7 ep  6 | train 0.946 | val 0.913 loss 0.294 |  0.1s | GPU 62°C 51% 23.4W | CPU 87°C | fan 5404/5220 rpm
+[23:58:07] CNN/s7 ep  7 | train 0.947 | val 0.936 loss 0.258 |  0.1s | GPU 62°C 51% 23.4W | CPU 87°C | fan 5404/5220 rpm *
+[23:58:07] CNN/s7 ep  8 | train 0.954 | val 0.941 loss 0.243 |  0.1s | GPU 61°C 51% 23.3W | CPU 87°C | fan 5390/5208 rpm *
+[23:58:07] CNN/s7 ep  9 | train 0.945 | val 0.943 loss 0.245 |  0.1s | GPU 61°C 51% 23.9W | CPU 87°C | fan 5390/5183 rpm
+[23:58:07] CNN/s7 ep 10 | train 0.951 | val 0.950 loss 0.279 |  0.1s | GPU 62°C 51% 24.6W | CPU 86°C | fan 5404/5170 rpm
+[23:58:07] CNN/s7 ep 11 | train 0.949 | val 0.953 loss 0.278 |  0.1s | GPU 62°C 67% 24.6W | CPU 86°C | fan 5390/5195 rpm
+[23:58:07] CNN/s7 ep 12 | train 0.949 | val 0.941 loss 0.279 |  0.1s | GPU 62°C 67% 24.4W | CPU 86°C | fan 5363/5195 rpm
+[23:58:07] CNN/s7 ep 13 | train 0.948 | val 0.939 loss 0.305 |  0.1s | GPU 61°C 67% 24.1W | CPU 86°C | fan 5337/5220 rpm
+[23:58:08] CNN/s7 ep 14 | train 0.956 | val 0.943 loss 0.301 |  0.1s | GPU 62°C 67% 24.0W | CPU 86°C | fan 5337/5220 rpm
+[23:58:08] CNN/s7 ep 15 | train 0.953 | val 0.944 loss 0.291 |  0.1s | GPU 61°C 55% 24.0W | CPU 86°C | fan 5337/5195 rpm
+[23:58:08] CNN/s7 ep 16 | train 0.953 | val 0.949 loss 0.300 |  0.1s | GPU 61°C 55% 24.6W | CPU 85°C | fan 5337/5195 rpm
+[23:58:08] CNN/s7 early stopping: 16-epoxa
+[23:58:08] frac__CNN__ch9__f0.25__s7: TEST aniqlik 0.9128, macro F1 0.9141
+[23:58:08] === frac__CNN__ch9__f0.25__s2024: 49478 parametr, train 1480 namuna ===
+[23:58:08] CNN/s2024 ep  1 | train 0.732 | val 0.881 loss 0.746 |  0.1s | GPU 61°C 55% 24.0W | CPU 86°C | fan 5363/5195 rpm *
+[23:58:08] CNN/s2024 ep  2 | train 0.909 | val 0.920 loss 0.366 |  0.1s | GPU 61°C 55% 23.5W | CPU 85°C | fan 5377/5208 rpm *
+[23:58:08] CNN/s2024 ep  3 | train 0.934 | val 0.955 loss 0.288 |  0.1s | GPU 61°C 53% 23.4W | CPU 85°C | fan 5417/5220 rpm *
+[23:58:08] CNN/s2024 ep  4 | train 0.938 | val 0.944 loss 0.299 |  0.1s | GPU 61°C 53% 23.4W | CPU 85°C | fan 5404/5220 rpm
+[23:58:08] CNN/s2024 ep  5 | train 0.937 | val 0.948 loss 0.253 |  0.1s | GPU 61°C 53% 23.8W | CPU 85°C | fan 5404/5208 rpm *
+[23:58:09] CNN/s2024 ep  6 | train 0.951 | val 0.944 loss 0.257 |  0.1s | GPU 61°C 53% 24.1W | CPU 85°C | fan 5417/5195 rpm
+[23:58:09] CNN/s2024 ep  7 | train 0.949 | val 0.932 loss 0.305 |  0.1s | GPU 61°C 66% 23.3W | CPU 84°C | fan 5404/5183 rpm
+[23:58:09] CNN/s2024 ep  8 | train 0.957 | val 0.917 loss 0.289 |  0.1s | GPU 61°C 66% 23.1W | CPU 84°C | fan 5390/5208 rpm
+[23:58:09] CNN/s2024 ep  9 | train 0.953 | val 0.925 loss 0.285 |  0.1s | GPU 61°C 66% 22.9W | CPU 84°C | fan 5377/5208 rpm
+[23:58:09] CNN/s2024 ep 10 | train 0.944 | val 0.908 loss 0.250 |  0.1s | GPU 61°C 66% 23.9W | CPU 84°C | fan 5417/5195 rpm *
+[23:58:09] CNN/s2024 ep 11 | train 0.964 | val 0.901 loss 0.291 |  0.1s | GPU 61°C 67% 24.2W | CPU 84°C | fan 5390/5195 rpm
+[23:58:09] CNN/s2024 ep 12 | train 0.957 | val 0.924 loss 0.294 |  0.1s | GPU 61°C 67% 24.1W | CPU 84°C | fan 5404/5208 rpm
+[23:58:09] CNN/s2024 ep 13 | train 0.957 | val 0.922 loss 0.275 |  0.1s | GPU 61°C 67% 24.1W | CPU 83°C | fan 5417/5195 rpm
+[23:58:10] CNN/s2024 ep 14 | train 0.966 | val 0.927 loss 0.272 |  0.1s | GPU 61°C 67% 24.0W | CPU 83°C | fan 5390/5208 rpm
+[23:58:10] CNN/s2024 ep 15 | train 0.962 | val 0.911 loss 0.372 |  0.1s | GPU 61°C 52% 23.4W | CPU 83°C | fan 5404/5208 rpm
+[23:58:10] CNN/s2024 ep 16 | train 0.961 | val 0.914 loss 0.340 |  0.1s | GPU 60°C 52% 24.3W | CPU 83°C | fan 5390/5183 rpm
+[23:58:10] CNN/s2024 ep 17 | train 0.961 | val 0.892 loss 0.322 |  0.1s | GPU 61°C 52% 24.7W | CPU 83°C | fan 5404/5195 rpm
+[23:58:10] CNN/s2024 ep 18 | train 0.960 | val 0.911 loss 0.318 |  0.1s | GPU 61°C 52% 24.6W | CPU 83°C | fan 5377/5208 rpm
+[23:58:10] CNN/s2024 early stopping: 18-epoxa
+[23:58:10] frac__CNN__ch9__f0.25__s2024: TEST aniqlik 0.9325, macro F1 0.9341
+[23:58:10] === frac__LSTM__ch9__f0.25__s42: 52870 parametr, train 1480 namuna ===
+[23:58:10] LSTM/s42 ep  1 | train 0.311 | val 0.439 loss 1.460 |  0.1s | GPU 61°C 45% 23.7W | CPU 84°C | fan 5377/5220 rpm *
+[23:58:10] LSTM/s42 ep  2 | train 0.374 | val 0.362 loss 1.436 |  0.1s | GPU 61°C 45% 23.6W | CPU 84°C | fan 5390/5220 rpm *
+[23:58:10] LSTM/s42 ep  3 | train 0.493 | val 0.623 loss 1.145 |  0.1s | GPU 61°C 45% 24.7W | CPU 84°C | fan 5390/5195 rpm *
+[23:58:11] LSTM/s42 ep  4 | train 0.622 | val 0.624 loss 0.801 |  0.1s | GPU 61°C 45% 25.2W | CPU 84°C | fan 5417/5183 rpm *
+[23:58:11] LSTM/s42 ep  5 | train 0.649 | val 0.644 loss 0.792 |  0.1s | GPU 61°C 67% 25.5W | CPU 84°C | fan 5390/5195 rpm *
+[23:58:11] LSTM/s42 ep  6 | train 0.657 | val 0.657 loss 0.673 |  0.1s | GPU 61°C 67% 25.5W | CPU 84°C | fan 5417/5220 rpm *
+[23:58:11] LSTM/s42 ep  7 | train 0.668 | val 0.641 loss 0.699 |  0.1s | GPU 61°C 67% 25.4W | CPU 84°C | fan 5404/5195 rpm
+[23:58:11] LSTM/s42 ep  8 | train 0.725 | val 0.776 loss 0.671 |  0.1s | GPU 61°C 67% 26.4W | CPU 84°C | fan 5390/5208 rpm *
+[23:58:11] LSTM/s42 ep  9 | train 0.786 | val 0.857 loss 0.514 |  0.1s | GPU 61°C 70% 26.9W | CPU 84°C | fan 5417/5220 rpm *
+[23:58:11] LSTM/s42 ep 10 | train 0.854 | val 0.838 loss 0.505 |  0.1s | GPU 61°C 70% 27.4W | CPU 84°C | fan 5390/5208 rpm *
+[23:58:11] LSTM/s42 ep 11 | train 0.859 | val 0.902 loss 0.414 |  0.1s | GPU 61°C 70% 27.4W | CPU 84°C | fan 5431/5183 rpm *
+[23:58:12] LSTM/s42 ep 12 | train 0.891 | val 0.882 loss 0.434 |  0.1s | GPU 61°C 70% 27.2W | CPU 84°C | fan 5404/5183 rpm
+[23:58:12] LSTM/s42 ep 13 | train 0.887 | val 0.877 loss 0.419 |  0.1s | GPU 61°C 63% 27.3W | CPU 84°C | fan 5390/5208 rpm
+[23:58:12] LSTM/s42 ep 14 | train 0.906 | val 0.828 loss 0.467 |  0.1s | GPU 61°C 63% 27.3W | CPU 84°C | fan 5431/5208 rpm
+[23:58:12] LSTM/s42 ep 15 | train 0.914 | val 0.896 loss 0.369 |  0.1s | GPU 61°C 63% 27.3W | CPU 84°C | fan 5417/5195 rpm *
+[23:58:12] LSTM/s42 ep 16 | train 0.922 | val 0.828 loss 0.494 |  0.1s | GPU 61°C 63% 27.3W | CPU 84°C | fan 5404/5195 rpm
+[23:58:12] LSTM/s42 ep 17 | train 0.918 | val 0.866 loss 0.377 |  0.1s | GPU 61°C 63% 27.1W | CPU 84°C | fan 5377/5208 rpm
+[23:58:12] LSTM/s42 ep 18 | train 0.936 | val 0.868 loss 0.381 |  0.1s | GPU 61°C 63% 27.3W | CPU 84°C | fan 5377/5195 rpm
+[23:58:12] LSTM/s42 ep 19 | train 0.920 | val 0.873 loss 0.485 |  0.1s | GPU 61°C 63% 27.4W | CPU 84°C | fan 5363/5208 rpm
+[23:58:13] LSTM/s42 ep 20 | train 0.907 | val 0.866 loss 0.351 |  0.1s | GPU 61°C 63% 27.4W | CPU 84°C | fan 5363/5183 rpm *
+[23:58:13] LSTM/s42 ep 21 | train 0.920 | val 0.912 loss 0.348 |  0.1s | GPU 61°C 50% 27.3W | CPU 84°C | fan 5390/5208 rpm *
+[23:58:13] LSTM/s42 ep 22 | train 0.933 | val 0.910 loss 0.332 |  0.1s | GPU 60°C 50% 27.1W | CPU 83°C | fan 5417/5208 rpm *
+[23:58:13] LSTM/s42 ep 23 | train 0.936 | val 0.885 loss 0.339 |  0.1s | GPU 61°C 50% 27.4W | CPU 83°C | fan 5417/5208 rpm
+[23:58:13] LSTM/s42 ep 24 | train 0.943 | val 0.917 loss 0.326 |  0.1s | GPU 61°C 50% 27.3W | CPU 83°C | fan 5404/5183 rpm *
+[23:58:13] LSTM/s42 ep 25 | train 0.944 | val 0.871 loss 0.361 |  0.1s | GPU 61°C 51% 27.3W | CPU 83°C | fan 5390/5183 rpm
+[23:58:13] LSTM/s42 ep 26 | train 0.936 | val 0.906 loss 0.351 |  0.1s | GPU 61°C 51% 27.3W | CPU 83°C | fan 5363/5195 rpm
+[23:58:13] LSTM/s42 ep 27 | train 0.936 | val 0.918 loss 0.353 |  0.1s | GPU 61°C 51% 27.1W | CPU 83°C | fan 5363/5220 rpm
+[23:58:14] LSTM/s42 ep 28 | train 0.939 | val 0.866 loss 0.395 |  0.1s | GPU 61°C 51% 27.3W | CPU 83°C | fan 5363/5208 rpm
+[23:58:14] LSTM/s42 ep 29 | train 0.943 | val 0.929 loss 0.312 |  0.1s | GPU 61°C 51% 27.3W | CPU 83°C | fan 5390/5208 rpm *
+[23:58:14] LSTM/s42 ep 30 | train 0.939 | val 0.908 loss 0.313 |  0.1s | GPU 61°C 52% 27.3W | CPU 83°C | fan 5390/5183 rpm
+[23:58:14] LSTM/s42 ep 31 | train 0.936 | val 0.890 loss 0.332 |  0.1s | GPU 61°C 52% 27.3W | CPU 83°C | fan 5431/5195 rpm
+[23:58:14] LSTM/s42 ep 32 | train 0.946 | val 0.915 loss 0.375 |  0.1s | GPU 61°C 52% 27.2W | CPU 83°C | fan 5417/5208 rpm
+[23:58:14] LSTM/s42 ep 33 | train 0.944 | val 0.916 loss 0.355 |  0.1s | GPU 61°C 52% 27.5W | CPU 83°C | fan 5417/5208 rpm
+[23:58:14] LSTM/s42 ep 34 | train 0.951 | val 0.876 loss 0.417 |  0.1s | GPU 61°C 64% 27.5W | CPU 83°C | fan 5377/5170 rpm
+[23:58:14] LSTM/s42 ep 35 | train 0.942 | val 0.901 loss 0.353 |  0.1s | GPU 60°C 64% 27.1W | CPU 83°C | fan 5390/5170 rpm
+[23:58:15] LSTM/s42 ep 36 | train 0.947 | val 0.914 loss 0.342 |  0.1s | GPU 60°C 64% 27.0W | CPU 83°C | fan 5404/5170 rpm
+[23:58:15] LSTM/s42 ep 37 | train 0.959 | val 0.901 loss 0.374 |  0.1s | GPU 61°C 64% 26.9W | CPU 83°C | fan 5404/5195 rpm
+[23:58:15] LSTM/s42 early stopping: 37-epoxa
+[23:58:15] frac__LSTM__ch9__f0.25__s42: TEST aniqlik 0.8704, macro F1 0.8703
+[23:58:15] === frac__LSTM__ch9__f0.25__s7: 52870 parametr, train 1480 namuna ===
+[23:58:15] LSTM/s7 ep  1 | train 0.305 | val 0.314 loss 1.493 |  0.1s | GPU 60°C 52% 26.2W | CPU 83°C | fan 5404/5183 rpm *
+[23:58:15] LSTM/s7 ep  2 | train 0.384 | val 0.371 loss 1.425 |  0.1s | GPU 60°C 52% 26.1W | CPU 83°C | fan 5404/5208 rpm *
+[23:58:15] LSTM/s7 ep  3 | train 0.519 | val 0.513 loss 1.201 |  0.1s | GPU 60°C 52% 26.1W | CPU 83°C | fan 5404/5220 rpm *
+[23:58:15] LSTM/s7 ep  4 | train 0.600 | val 0.614 loss 0.881 |  0.1s | GPU 60°C 52% 26.1W | CPU 83°C | fan 5390/5208 rpm *
+[23:58:15] LSTM/s7 ep  5 | train 0.611 | val 0.624 loss 0.837 |  0.1s | GPU 61°C 52% 26.1W | CPU 83°C | fan 5390/5183 rpm *
+[23:58:15] LSTM/s7 ep  6 | train 0.646 | val 0.596 loss 0.920 |  0.1s | GPU 61°C 52% 26.7W | CPU 83°C | fan 5390/5183 rpm
+[23:58:16] LSTM/s7 ep  7 | train 0.681 | val 0.597 loss 0.887 |  0.1s | GPU 60°C 52% 26.3W | CPU 83°C | fan 5417/5208 rpm
+[23:58:16] LSTM/s7 ep  8 | train 0.681 | val 0.637 loss 0.807 |  0.1s | GPU 60°C 62% 26.7W | CPU 83°C | fan 5417/5208 rpm *
+[23:58:16] LSTM/s7 ep  9 | train 0.699 | val 0.690 loss 0.807 |  0.1s | GPU 60°C 62% 26.7W | CPU 83°C | fan 5404/5183 rpm *
+[23:58:16] LSTM/s7 ep 10 | train 0.763 | val 0.715 loss 0.750 |  0.1s | GPU 61°C 62% 27.4W | CPU 83°C | fan 5363/5208 rpm *
+[23:58:16] LSTM/s7 ep 11 | train 0.778 | val 0.762 loss 0.698 |  0.1s | GPU 61°C 62% 27.4W | CPU 84°C | fan 5337/5183 rpm *
+[23:58:16] LSTM/s7 ep 12 | train 0.834 | val 0.781 loss 0.652 |  0.1s | GPU 60°C 51% 27.1W | CPU 84°C | fan 5337/5208 rpm *
+[23:58:16] LSTM/s7 ep 13 | train 0.853 | val 0.836 loss 0.601 |  0.1s | GPU 60°C 51% 27.3W | CPU 84°C | fan 5337/5208 rpm *
+[23:58:16] LSTM/s7 ep 14 | train 0.868 | val 0.826 loss 0.608 |  0.1s | GPU 61°C 51% 27.3W | CPU 84°C | fan 5350/5208 rpm
+[23:58:17] LSTM/s7 ep 15 | train 0.914 | val 0.855 loss 0.569 |  0.1s | GPU 60°C 51% 26.8W | CPU 84°C | fan 5363/5183 rpm *
+[23:58:17] LSTM/s7 ep 16 | train 0.921 | val 0.822 loss 0.590 |  0.1s | GPU 60°C 54% 27.0W | CPU 85°C | fan 5390/5170 rpm
+[23:58:17] LSTM/s7 ep 17 | train 0.919 | val 0.855 loss 0.537 |  0.1s | GPU 60°C 54% 27.0W | CPU 85°C | fan 5404/5195 rpm *
+[23:58:17] LSTM/s7 ep 18 | train 0.911 | val 0.875 loss 0.488 |  0.1s | GPU 61°C 54% 26.8W | CPU 85°C | fan 5404/5208 rpm *
+[23:58:17] LSTM/s7 ep 19 | train 0.919 | val 0.891 loss 0.526 |  0.1s | GPU 60°C 54% 26.8W | CPU 85°C | fan 5390/5195 rpm
+[23:58:17] LSTM/s7 ep 20 | train 0.936 | val 0.888 loss 0.485 |  0.1s | GPU 61°C 51% 26.8W | CPU 85°C | fan 5390/5208 rpm *
+[23:58:17] LSTM/s7 ep 21 | train 0.931 | val 0.866 loss 0.572 |  0.1s | GPU 60°C 51% 27.0W | CPU 85°C | fan 5417/5220 rpm
+[23:58:17] LSTM/s7 ep 22 | train 0.934 | val 0.883 loss 0.534 |  0.1s | GPU 60°C 51% 26.9W | CPU 86°C | fan 5404/5195 rpm
+[23:58:18] LSTM/s7 ep 23 | train 0.943 | val 0.870 loss 0.463 |  0.1s | GPU 61°C 51% 26.8W | CPU 85°C | fan 5377/5183 rpm *
+[23:58:18] LSTM/s7 ep 24 | train 0.941 | val 0.883 loss 0.477 |  0.1s | GPU 60°C 51% 27.3W | CPU 85°C | fan 5377/5195 rpm
+[23:58:18] LSTM/s7 ep 25 | train 0.944 | val 0.894 loss 0.503 |  0.1s | GPU 60°C 51% 27.4W | CPU 85°C | fan 5390/5208 rpm
+[23:58:18] LSTM/s7 ep 26 | train 0.948 | val 0.856 loss 0.648 |  0.1s | GPU 60°C 51% 27.3W | CPU 85°C | fan 5404/5195 rpm
+[23:58:18] LSTM/s7 ep 27 | train 0.946 | val 0.883 loss 0.537 |  0.1s | GPU 60°C 51% 27.5W | CPU 85°C | fan 5404/5220 rpm
+[23:58:18] LSTM/s7 ep 28 | train 0.955 | val 0.880 loss 0.505 |  0.1s | GPU 61°C 51% 27.4W | CPU 84°C | fan 5390/5233 rpm
+[23:58:18] LSTM/s7 ep 29 | train 0.947 | val 0.892 loss 0.520 |  0.1s | GPU 60°C 51% 27.4W | CPU 84°C | fan 5390/5208 rpm
+[23:58:18] LSTM/s7 ep 30 | train 0.947 | val 0.899 loss 0.532 |  0.1s | GPU 60°C 51% 27.3W | CPU 84°C | fan 5404/5170 rpm
+[23:58:18] LSTM/s7 ep 31 | train 0.952 | val 0.878 loss 0.606 |  0.1s | GPU 60°C 51% 27.1W | CPU 84°C | fan 5390/5158 rpm
+[23:58:18] LSTM/s7 early stopping: 31-epoxa
+[23:58:19] frac__LSTM__ch9__f0.25__s7: TEST aniqlik 0.8867, macro F1 0.8866
+[23:58:19] === frac__LSTM__ch9__f0.25__s2024: 52870 parametr, train 1480 namuna ===
+[23:58:19] LSTM/s2024 ep  1 | train 0.336 | val 0.341 loss 1.458 |  0.1s | GPU 60°C 51% 26.6W | CPU 84°C | fan 5390/5183 rpm *
+[23:58:19] LSTM/s2024 ep  2 | train 0.407 | val 0.501 loss 1.255 |  0.1s | GPU 60°C 51% 26.4W | CPU 84°C | fan 5417/5195 rpm *
+[23:58:19] LSTM/s2024 ep  3 | train 0.540 | val 0.613 loss 1.078 |  0.1s | GPU 59°C 51% 26.1W | CPU 84°C | fan 5431/5208 rpm *
+[23:58:19] LSTM/s2024 ep  4 | train 0.643 | val 0.610 loss 0.813 |  0.1s | GPU 60°C 51% 25.7W | CPU 84°C | fan 5417/5233 rpm *
+[23:58:19] LSTM/s2024 ep  5 | train 0.651 | val 0.648 loss 0.734 |  0.1s | GPU 60°C 53% 25.7W | CPU 84°C | fan 5377/5220 rpm *
+[23:58:19] LSTM/s2024 ep  6 | train 0.670 | val 0.654 loss 0.799 |  0.1s | GPU 60°C 53% 25.7W | CPU 84°C | fan 5390/5208 rpm
+[23:58:20] LSTM/s2024 ep  7 | train 0.688 | val 0.646 loss 0.811 |  0.1s | GPU 60°C 53% 25.7W | CPU 84°C | fan 5404/5195 rpm
+[23:58:20] LSTM/s2024 ep  8 | train 0.701 | val 0.693 loss 0.748 |  0.1s | GPU 60°C 53% 25.2W | CPU 84°C | fan 5390/5195 rpm
+[23:58:20] LSTM/s2024 ep  9 | train 0.772 | val 0.772 loss 0.622 |  0.1s | GPU 60°C 50% 25.6W | CPU 84°C | fan 5404/5195 rpm *
+[23:58:20] LSTM/s2024 ep 10 | train 0.841 | val 0.818 loss 0.599 |  0.1s | GPU 60°C 50% 26.3W | CPU 85°C | fan 5390/5195 rpm *
+[23:58:20] LSTM/s2024 ep 11 | train 0.884 | val 0.827 loss 0.554 |  0.1s | GPU 60°C 50% 26.9W | CPU 85°C | fan 5404/5208 rpm *
+[23:58:20] LSTM/s2024 ep 12 | train 0.885 | val 0.873 loss 0.450 |  0.1s | GPU 60°C 50% 26.6W | CPU 85°C | fan 5390/5208 rpm *
+[23:58:20] LSTM/s2024 ep 13 | train 0.901 | val 0.820 loss 0.612 |  0.1s | GPU 60°C 52% 26.5W | CPU 85°C | fan 5390/5208 rpm
+[23:58:20] LSTM/s2024 ep 14 | train 0.905 | val 0.912 loss 0.353 |  0.1s | GPU 60°C 52% 26.5W | CPU 85°C | fan 5390/5195 rpm *
+[23:58:20] LSTM/s2024 ep 15 | train 0.928 | val 0.848 loss 0.452 |  0.1s | GPU 60°C 52% 27.0W | CPU 85°C | fan 5417/5195 rpm
+[23:58:21] LSTM/s2024 ep 16 | train 0.931 | val 0.871 loss 0.487 |  0.1s | GPU 60°C 52% 27.2W | CPU 84°C | fan 5431/5208 rpm
+[23:58:21] LSTM/s2024 ep 17 | train 0.939 | val 0.866 loss 0.534 |  0.1s | GPU 60°C 67% 27.3W | CPU 84°C | fan 5404/5208 rpm
+[23:58:21] LSTM/s2024 ep 18 | train 0.945 | val 0.906 loss 0.398 |  0.1s | GPU 60°C 67% 27.3W | CPU 84°C | fan 5390/5208 rpm
+[23:58:21] LSTM/s2024 ep 19 | train 0.951 | val 0.897 loss 0.425 |  0.1s | GPU 60°C 67% 27.2W | CPU 84°C | fan 5377/5183 rpm
+[23:58:21] LSTM/s2024 ep 20 | train 0.954 | val 0.876 loss 0.411 |  0.1s | GPU 60°C 67% 27.1W | CPU 83°C | fan 5390/5183 rpm
+[23:58:21] LSTM/s2024 ep 21 | train 0.954 | val 0.891 loss 0.472 |  0.1s | GPU 60°C 70% 27.3W | CPU 83°C | fan 5404/5220 rpm
+[23:58:21] LSTM/s2024 ep 22 | train 0.961 | val 0.894 loss 0.443 |  0.1s | GPU 60°C 70% 27.2W | CPU 83°C | fan 5404/5208 rpm
+[23:58:21] LSTM/s2024 early stopping: 22-epoxa
+[23:58:21] frac__LSTM__ch9__f0.25__s2024: TEST aniqlik 0.8554, macro F1 0.8535
+[23:58:21] === frac__CNN-LSTM__ch9__f0.25__s42: 57414 parametr, train 1480 namuna ===
+[23:58:22] CNN-LSTM/s42 ep  1 | train 0.540 | val 0.589 loss 0.979 |  0.1s | GPU 59°C 70% 26.4W | CPU 83°C | fan 5377/5208 rpm *
+[23:58:22] CNN-LSTM/s42 ep  2 | train 0.703 | val 0.814 loss 0.605 |  0.1s | GPU 59°C 70% 25.5W | CPU 83°C | fan 5390/5208 rpm *
+[23:58:22] CNN-LSTM/s42 ep  3 | train 0.798 | val 0.785 loss 0.561 |  0.1s | GPU 59°C 70% 25.4W | CPU 83°C | fan 5404/5170 rpm *
+[23:58:22] CNN-LSTM/s42 ep  4 | train 0.875 | val 0.852 loss 0.405 |  0.1s | GPU 59°C 70% 25.2W | CPU 82°C | fan 5404/5183 rpm *
+[23:58:22] CNN-LSTM/s42 ep  5 | train 0.915 | val 0.862 loss 0.428 |  0.1s | GPU 59°C 70% 25.0W | CPU 83°C | fan 5404/5195 rpm
+[23:58:22] CNN-LSTM/s42 ep  6 | train 0.924 | val 0.929 loss 0.265 |  0.1s | GPU 59°C 51% 24.5W | CPU 83°C | fan 5390/5208 rpm *
+[23:58:22] CNN-LSTM/s42 ep  7 | train 0.932 | val 0.945 loss 0.218 |  0.1s | GPU 59°C 51% 24.1W | CPU 83°C | fan 5390/5220 rpm *
+[23:58:22] CNN-LSTM/s42 ep  8 | train 0.937 | val 0.883 loss 0.369 |  0.1s | GPU 60°C 51% 23.9W | CPU 83°C | fan 5404/5220 rpm
+[23:58:23] CNN-LSTM/s42 ep  9 | train 0.943 | val 0.884 loss 0.363 |  0.1s | GPU 59°C 51% 23.6W | CPU 82°C | fan 5404/5183 rpm
+[23:58:23] CNN-LSTM/s42 ep 10 | train 0.932 | val 0.893 loss 0.335 |  0.1s | GPU 59°C 51% 24.1W | CPU 82°C | fan 5377/5183 rpm
+[23:58:23] CNN-LSTM/s42 ep 11 | train 0.938 | val 0.874 loss 0.473 |  0.1s | GPU 59°C 51% 24.1W | CPU 82°C | fan 5363/5183 rpm
+[23:58:23] CNN-LSTM/s42 ep 12 | train 0.934 | val 0.878 loss 0.443 |  0.1s | GPU 59°C 51% 24.3W | CPU 82°C | fan 5377/5208 rpm
+[23:58:23] CNN-LSTM/s42 ep 13 | train 0.938 | val 0.901 loss 0.339 |  0.1s | GPU 59°C 51% 24.3W | CPU 82°C | fan 5390/5195 rpm
+[23:58:23] CNN-LSTM/s42 ep 14 | train 0.939 | val 0.899 loss 0.353 |  0.1s | GPU 59°C 51% 24.3W | CPU 82°C | fan 5417/5208 rpm
+[23:58:23] CNN-LSTM/s42 ep 15 | train 0.952 | val 0.927 loss 0.269 |  0.1s | GPU 59°C 51% 24.2W | CPU 81°C | fan 5431/5183 rpm
+[23:58:23] CNN-LSTM/s42 early stopping: 15-epoxa
+[23:58:23] frac__CNN-LSTM__ch9__f0.25__s42: TEST aniqlik 0.9036, macro F1 0.9030
+[23:58:23] === frac__CNN-LSTM__ch9__f0.25__s7: 57414 parametr, train 1480 namuna ===
+[23:58:24] CNN-LSTM/s7 ep  1 | train 0.528 | val 0.546 loss 1.017 |  0.1s | GPU 58°C 51% 23.8W | CPU 82°C | fan 5390/5208 rpm *
+[23:58:24] CNN-LSTM/s7 ep  2 | train 0.672 | val 0.709 loss 0.688 |  0.1s | GPU 59°C 51% 23.7W | CPU 82°C | fan 5390/5220 rpm *
+[23:58:24] CNN-LSTM/s7 ep  3 | train 0.768 | val 0.777 loss 0.571 |  0.1s | GPU 59°C 52% 23.5W | CPU 81°C | fan 5377/5208 rpm *
+[23:58:24] CNN-LSTM/s7 ep  4 | train 0.859 | val 0.909 loss 0.367 |  0.1s | GPU 59°C 52% 23.4W | CPU 81°C | fan 5417/5183 rpm *
+[23:58:24] CNN-LSTM/s7 ep  5 | train 0.930 | val 0.893 loss 0.373 |  0.1s | GPU 59°C 52% 23.5W | CPU 81°C | fan 5404/5195 rpm
+[23:58:24] CNN-LSTM/s7 ep  6 | train 0.944 | val 0.933 loss 0.288 |  0.1s | GPU 59°C 52% 23.4W | CPU 81°C | fan 5417/5208 rpm *
+[23:58:24] CNN-LSTM/s7 ep  7 | train 0.932 | val 0.889 loss 0.430 |  0.1s | GPU 59°C 51% 23.4W | CPU 81°C | fan 5404/5208 rpm
+[23:58:24] CNN-LSTM/s7 ep  8 | train 0.937 | val 0.852 loss 0.490 |  0.1s | GPU 59°C 51% 23.4W | CPU 81°C | fan 5390/5195 rpm
+[23:58:25] CNN-LSTM/s7 ep  9 | train 0.934 | val 0.906 loss 0.272 |  0.1s | GPU 59°C 51% 24.1W | CPU 80°C | fan 5390/5195 rpm *
+[23:58:25] CNN-LSTM/s7 ep 10 | train 0.939 | val 0.883 loss 0.310 |  0.1s | GPU 59°C 51% 23.3W | CPU 80°C | fan 5390/5208 rpm
+[23:58:25] CNN-LSTM/s7 ep 11 | train 0.947 | val 0.936 loss 0.268 |  0.1s | GPU 59°C 51% 23.1W | CPU 80°C | fan 5404/5208 rpm *
+[23:58:25] CNN-LSTM/s7 ep 12 | train 0.946 | val 0.924 loss 0.251 |  0.1s | GPU 58°C 51% 24.1W | CPU 80°C | fan 5417/5208 rpm *
+[23:58:25] CNN-LSTM/s7 ep 13 | train 0.950 | val 0.932 loss 0.292 |  0.1s | GPU 59°C 51% 23.7W | CPU 80°C | fan 5404/5195 rpm
+[23:58:25] CNN-LSTM/s7 ep 14 | train 0.949 | val 0.914 loss 0.361 |  0.1s | GPU 59°C 51% 23.4W | CPU 80°C | fan 5404/5183 rpm
+[23:58:25] CNN-LSTM/s7 ep 15 | train 0.951 | val 0.938 loss 0.266 |  0.1s | GPU 59°C 51% 23.4W | CPU 80°C | fan 5363/5195 rpm
+[23:58:25] CNN-LSTM/s7 ep 16 | train 0.944 | val 0.937 loss 0.277 |  0.1s | GPU 58°C 51% 23.9W | CPU 81°C | fan 5363/5208 rpm
+[23:58:26] CNN-LSTM/s7 ep 17 | train 0.942 | val 0.937 loss 0.238 |  0.1s | GPU 59°C 51% 24.0W | CPU 81°C | fan 5363/5195 rpm *
+[23:58:26] CNN-LSTM/s7 ep 18 | train 0.939 | val 0.840 loss 0.739 |  0.1s | GPU 59°C 51% 23.7W | CPU 81°C | fan 5390/5208 rpm
+[23:58:26] CNN-LSTM/s7 ep 19 | train 0.943 | val 0.910 loss 0.336 |  0.1s | GPU 59°C 51% 24.1W | CPU 81°C | fan 5404/5195 rpm
+[23:58:26] CNN-LSTM/s7 ep 20 | train 0.950 | val 0.906 loss 0.381 |  0.1s | GPU 59°C 51% 24.2W | CPU 81°C | fan 5417/5208 rpm
+[23:58:26] CNN-LSTM/s7 ep 21 | train 0.946 | val 0.936 loss 0.273 |  0.1s | GPU 58°C 51% 24.1W | CPU 81°C | fan 5404/5195 rpm
+[23:58:26] CNN-LSTM/s7 ep 22 | train 0.952 | val 0.931 loss 0.301 |  0.1s | GPU 59°C 51% 24.3W | CPU 81°C | fan 5417/5195 rpm
+[23:58:26] CNN-LSTM/s7 ep 23 | train 0.953 | val 0.948 loss 0.259 |  0.1s | GPU 59°C 64% 24.3W | CPU 81°C | fan 5377/5195 rpm
+[23:58:26] CNN-LSTM/s7 ep 24 | train 0.956 | val 0.946 loss 0.263 |  0.1s | GPU 59°C 64% 24.3W | CPU 81°C | fan 5377/5220 rpm
+[23:58:26] CNN-LSTM/s7 ep 25 | train 0.959 | val 0.941 loss 0.248 |  0.1s | GPU 59°C 64% 24.2W | CPU 81°C | fan 5390/5220 rpm
+[23:58:26] CNN-LSTM/s7 early stopping: 25-epoxa
+[23:58:27] frac__CNN-LSTM__ch9__f0.25__s7: TEST aniqlik 0.8972, macro F1 0.8980
+[23:58:27] === frac__CNN-LSTM__ch9__f0.25__s2024: 57414 parametr, train 1480 namuna ===
+[23:58:27] CNN-LSTM/s2024 ep  1 | train 0.551 | val 0.690 loss 1.055 |  0.1s | GPU 58°C 64% 23.7W | CPU 82°C | fan 5417/5195 rpm *
+[23:58:27] CNN-LSTM/s2024 ep  2 | train 0.717 | val 0.782 loss 0.629 |  0.1s | GPU 59°C 64% 23.6W | CPU 82°C | fan 5404/5195 rpm *
+[23:58:27] CNN-LSTM/s2024 ep  3 | train 0.848 | val 0.872 loss 0.456 |  0.1s | GPU 59°C 64% 23.6W | CPU 81°C | fan 5390/5220 rpm *
+[23:58:27] CNN-LSTM/s2024 ep  4 | train 0.904 | val 0.838 loss 0.463 |  0.1s | GPU 58°C 64% 23.5W | CPU 81°C | fan 5404/5220 rpm
+[23:58:27] CNN-LSTM/s2024 ep  5 | train 0.929 | val 0.859 loss 0.410 |  0.1s | GPU 58°C 62% 23.5W | CPU 81°C | fan 5404/5208 rpm *
+[23:58:27] CNN-LSTM/s2024 ep  6 | train 0.926 | val 0.936 loss 0.263 |  0.1s | GPU 58°C 62% 23.7W | CPU 81°C | fan 5390/5195 rpm *
+[23:58:27] CNN-LSTM/s2024 ep  7 | train 0.936 | val 0.871 loss 0.425 |  0.1s | GPU 59°C 62% 23.7W | CPU 81°C | fan 5404/5183 rpm
+[23:58:28] CNN-LSTM/s2024 ep  8 | train 0.937 | val 0.900 loss 0.311 |  0.1s | GPU 59°C 62% 23.7W | CPU 81°C | fan 5377/5195 rpm
+[23:58:28] CNN-LSTM/s2024 ep  9 | train 0.949 | val 0.912 loss 0.250 |  0.1s | GPU 58°C 53% 23.5W | CPU 81°C | fan 5404/5195 rpm *
+[23:58:28] CNN-LSTM/s2024 ep 10 | train 0.947 | val 0.901 loss 0.259 |  0.1s | GPU 58°C 53% 24.1W | CPU 81°C | fan 5390/5208 rpm
+[23:58:28] CNN-LSTM/s2024 ep 11 | train 0.956 | val 0.890 loss 0.281 |  0.1s | GPU 58°C 53% 24.4W | CPU 81°C | fan 5390/5220 rpm
+[23:58:28] CNN-LSTM/s2024 ep 12 | train 0.952 | val 0.895 loss 0.330 |  0.1s | GPU 59°C 53% 24.4W | CPU 80°C | fan 5417/5208 rpm
+[23:58:28] CNN-LSTM/s2024 ep 13 | train 0.951 | val 0.928 loss 0.272 |  0.1s | GPU 58°C 50% 24.4W | CPU 80°C | fan 5417/5195 rpm
+[23:58:28] CNN-LSTM/s2024 ep 14 | train 0.944 | val 0.903 loss 0.252 |  0.1s | GPU 58°C 50% 24.1W | CPU 80°C | fan 5417/5183 rpm
+[23:58:28] CNN-LSTM/s2024 ep 15 | train 0.955 | val 0.910 loss 0.246 |  0.1s | GPU 58°C 50% 24.3W | CPU 80°C | fan 5417/5195 rpm *
+[23:58:29] CNN-LSTM/s2024 ep 16 | train 0.956 | val 0.923 loss 0.250 |  0.1s | GPU 58°C 50% 24.3W | CPU 80°C | fan 5363/5220 rpm
+[23:58:29] CNN-LSTM/s2024 ep 17 | train 0.957 | val 0.919 loss 0.249 |  0.1s | GPU 59°C 50% 24.3W | CPU 80°C | fan 5363/5220 rpm
+[23:58:29] CNN-LSTM/s2024 ep 18 | train 0.953 | val 0.915 loss 0.253 |  0.1s | GPU 58°C 52% 24.3W | CPU 80°C | fan 5390/5220 rpm
+[23:58:29] CNN-LSTM/s2024 ep 19 | train 0.963 | val 0.918 loss 0.264 |  0.1s | GPU 58°C 52% 24.0W | CPU 80°C | fan 5377/5208 rpm
+[23:58:29] CNN-LSTM/s2024 ep 20 | train 0.960 | val 0.915 loss 0.260 |  0.1s | GPU 58°C 52% 24.1W | CPU 80°C | fan 5390/5195 rpm
+[23:58:29] CNN-LSTM/s2024 ep 21 | train 0.968 | val 0.915 loss 0.240 |  0.1s | GPU 58°C 52% 24.0W | CPU 80°C | fan 5431/5183 rpm *
+[23:58:29] CNN-LSTM/s2024 ep 22 | train 0.958 | val 0.915 loss 0.247 |  0.1s | GPU 58°C 52% 24.0W | CPU 80°C | fan 5417/5208 rpm
+[23:58:29] CNN-LSTM/s2024 ep 23 | train 0.957 | val 0.913 loss 0.246 |  0.1s | GPU 58°C 52% 24.1W | CPU 80°C | fan 5390/5208 rpm
+[23:58:29] CNN-LSTM/s2024 ep 24 | train 0.958 | val 0.914 loss 0.243 |  0.1s | GPU 58°C 52% 24.0W | CPU 79°C | fan 5417/5195 rpm
+[23:58:30] CNN-LSTM/s2024 ep 25 | train 0.961 | val 0.906 loss 0.256 |  0.1s | GPU 58°C 52% 24.1W | CPU 79°C | fan 5390/5195 rpm
+[23:58:30] CNN-LSTM/s2024 ep 26 | train 0.965 | val 0.916 loss 0.243 |  0.1s | GPU 58°C 65% 23.5W | CPU 79°C | fan 5417/5208 rpm
+[23:58:30] CNN-LSTM/s2024 ep 27 | train 0.968 | val 0.921 loss 0.267 |  0.1s | GPU 58°C 65% 24.0W | CPU 79°C | fan 5404/5220 rpm
+[23:58:30] CNN-LSTM/s2024 ep 28 | train 0.966 | val 0.917 loss 0.265 |  0.1s | GPU 58°C 65% 24.0W | CPU 80°C | fan 5377/5208 rpm
+[23:58:30] CNN-LSTM/s2024 ep 29 | train 0.966 | val 0.915 loss 0.263 |  0.1s | GPU 58°C 65% 23.8W | CPU 80°C | fan 5390/5195 rpm
+[23:58:30] CNN-LSTM/s2024 early stopping: 29-epoxa
+[23:58:30] frac__CNN-LSTM__ch9__f0.25__s2024: TEST aniqlik 0.9220, macro F1 0.9221
+[23:58:30] === frac__CNN__ch9__f0.5__s42: 49478 parametr, train 2961 namuna ===
+[23:58:30] CNN/s42 ep  1 | train 0.818 | val 0.890 loss 0.399 |  0.1s | GPU 58°C 65% 23.6W | CPU 81°C | fan 5390/5183 rpm *
+[23:58:31] CNN/s42 ep  2 | train 0.946 | val 0.931 loss 0.259 |  0.1s | GPU 58°C 65% 23.7W | CPU 82°C | fan 5390/5183 rpm *
+[23:58:31] CNN/s42 ep  3 | train 0.946 | val 0.937 loss 0.300 |  0.1s | GPU 58°C 87% 23.6W | CPU 82°C | fan 5417/5220 rpm
+[23:58:31] CNN/s42 ep  4 | train 0.953 | val 0.954 loss 0.256 |  0.1s | GPU 58°C 87% 24.9W | CPU 82°C | fan 5404/5220 rpm *
+[23:58:31] CNN/s42 ep  5 | train 0.953 | val 0.936 loss 0.266 |  0.1s | GPU 58°C 87% 25.1W | CPU 82°C | fan 5404/5195 rpm
+[23:58:31] CNN/s42 ep  6 | train 0.956 | val 0.945 loss 0.241 |  0.1s | GPU 58°C 87% 24.9W | CPU 83°C | fan 5404/5195 rpm *
+[23:58:31] CNN/s42 ep  7 | train 0.953 | val 0.939 loss 0.266 |  0.1s | GPU 58°C 87% 26.6W | CPU 83°C | fan 5377/5183 rpm
+[23:58:32] CNN/s42 ep  8 | train 0.957 | val 0.922 loss 0.262 |  0.1s | GPU 59°C 87% 26.7W | CPU 83°C | fan 5417/5220 rpm
+[23:58:32] CNN/s42 ep  9 | train 0.954 | val 0.936 loss 0.295 |  0.1s | GPU 58°C 87% 26.4W | CPU 82°C | fan 5390/5220 rpm
+[23:58:32] CNN/s42 ep 10 | train 0.957 | val 0.919 loss 0.295 |  0.1s | GPU 58°C 87% 26.4W | CPU 82°C | fan 5390/5208 rpm
+[23:58:32] CNN/s42 ep 11 | train 0.956 | val 0.918 loss 0.287 |  0.1s | GPU 58°C 87% 26.6W | CPU 82°C | fan 5404/5183 rpm
+[23:58:32] CNN/s42 ep 12 | train 0.958 | val 0.909 loss 0.298 |  0.1s | GPU 58°C 87% 26.5W | CPU 82°C | fan 5377/5208 rpm
+[23:58:32] CNN/s42 ep 13 | train 0.959 | val 0.913 loss 0.323 |  0.1s | GPU 58°C 87% 26.1W | CPU 82°C | fan 5377/5195 rpm
+[23:58:33] CNN/s42 ep 14 | train 0.959 | val 0.908 loss 0.339 |  0.1s | GPU 58°C 87% 26.4W | CPU 82°C | fan 5404/5208 rpm
+[23:58:33] CNN/s42 early stopping: 14-epoxa
+[23:58:33] frac__CNN__ch9__f0.5__s42: TEST aniqlik 0.9121, macro F1 0.9127
+[23:58:33] === frac__CNN__ch9__f0.5__s7: 49478 parametr, train 2961 namuna ===
+[23:58:33] CNN/s7 ep  1 | train 0.799 | val 0.943 loss 0.345 |  0.1s | GPU 58°C 87% 24.9W | CPU 82°C | fan 5390/5208 rpm *
+[23:58:33] CNN/s7 ep  2 | train 0.936 | val 0.946 loss 0.263 |  0.1s | GPU 58°C 87% 25.4W | CPU 82°C | fan 5431/5183 rpm *
+[23:58:33] CNN/s7 ep  3 | train 0.951 | val 0.955 loss 0.242 |  0.1s | GPU 58°C 87% 25.5W | CPU 82°C | fan 5417/5208 rpm *
+[23:58:33] CNN/s7 ep  4 | train 0.953 | val 0.944 loss 0.253 |  0.1s | GPU 58°C 87% 25.1W | CPU 82°C | fan 5390/5183 rpm
+[23:58:34] CNN/s7 ep  5 | train 0.954 | val 0.943 loss 0.282 |  0.1s | GPU 58°C 87% 25.1W | CPU 81°C | fan 5390/5183 rpm
+[23:58:34] CNN/s7 ep  6 | train 0.953 | val 0.929 loss 0.256 |  0.1s | GPU 58°C 87% 25.7W | CPU 81°C | fan 5390/5195 rpm
+[23:58:34] CNN/s7 ep  7 | train 0.961 | val 0.929 loss 0.332 |  0.1s | GPU 58°C 87% 26.3W | CPU 81°C | fan 5404/5233 rpm
+[23:58:34] CNN/s7 ep  8 | train 0.952 | val 0.893 loss 0.300 |  0.1s | GPU 58°C 69% 26.6W | CPU 81°C | fan 5377/5208 rpm
+[23:58:34] CNN/s7 ep  9 | train 0.956 | val 0.918 loss 0.289 |  0.1s | GPU 58°C 69% 26.7W | CPU 80°C | fan 5377/5183 rpm
+[23:58:34] CNN/s7 ep 10 | train 0.960 | val 0.906 loss 0.309 |  0.1s | GPU 58°C 69% 26.5W | CPU 80°C | fan 5404/5195 rpm
+[23:58:35] CNN/s7 ep 11 | train 0.958 | val 0.930 loss 0.295 |  0.1s | GPU 58°C 68% 26.6W | CPU 80°C | fan 5404/5208 rpm
+[23:58:35] CNN/s7 early stopping: 11-epoxa
+[23:58:35] frac__CNN__ch9__f0.5__s7: TEST aniqlik 0.9067, macro F1 0.9083
+[23:58:35] === frac__CNN__ch9__f0.5__s2024: 49478 parametr, train 2961 namuna ===
+[23:58:35] CNN/s2024 ep  1 | train 0.814 | val 0.909 loss 0.428 |  0.1s | GPU 58°C 68% 25.3W | CPU 80°C | fan 5404/5195 rpm *
+[23:58:35] CNN/s2024 ep  2 | train 0.933 | val 0.938 loss 0.278 |  0.1s | GPU 58°C 68% 25.6W | CPU 80°C | fan 5390/5195 rpm *
+[23:58:35] CNN/s2024 ep  3 | train 0.945 | val 0.927 loss 0.251 |  0.1s | GPU 58°C 68% 25.7W | CPU 80°C | fan 5431/5208 rpm *
+[23:58:35] CNN/s2024 ep  4 | train 0.946 | val 0.939 loss 0.255 |  0.1s | GPU 58°C 68% 25.2W | CPU 80°C | fan 5404/5183 rpm
+[23:58:36] CNN/s2024 ep  5 | train 0.950 | val 0.912 loss 0.263 |  0.1s | GPU 58°C 68% 25.2W | CPU 80°C | fan 5404/5208 rpm
+[23:58:36] CNN/s2024 ep  6 | train 0.952 | val 0.920 loss 0.267 |  0.1s | GPU 58°C 68% 25.6W | CPU 80°C | fan 5390/5183 rpm
+[23:58:36] CNN/s2024 ep  7 | train 0.955 | val 0.901 loss 0.298 |  0.1s | GPU 58°C 68% 26.1W | CPU 80°C | fan 5404/5195 rpm
+[23:58:36] CNN/s2024 ep  8 | train 0.948 | val 0.901 loss 0.319 |  0.1s | GPU 58°C 76% 26.5W | CPU 80°C | fan 5390/5195 rpm
+[23:58:36] CNN/s2024 ep  9 | train 0.955 | val 0.898 loss 0.300 |  0.1s | GPU 58°C 76% 26.5W | CPU 80°C | fan 5390/5208 rpm
+[23:58:36] CNN/s2024 ep 10 | train 0.952 | val 0.898 loss 0.325 |  0.1s | GPU 58°C 76% 26.3W | CPU 80°C | fan 5390/5208 rpm
+[23:58:37] CNN/s2024 ep 11 | train 0.959 | val 0.917 loss 0.316 |  0.1s | GPU 58°C 71% 26.6W | CPU 80°C | fan 5404/5183 rpm
+[23:58:37] CNN/s2024 early stopping: 11-epoxa
+[23:58:37] frac__CNN__ch9__f0.5__s2024: TEST aniqlik 0.9141, macro F1 0.9151
+[23:58:37] === frac__LSTM__ch9__f0.5__s42: 52870 parametr, train 2961 namuna ===
+[23:58:37] LSTM/s42 ep  1 | train 0.353 | val 0.366 loss 1.446 |  0.1s | GPU 58°C 71% 25.5W | CPU 81°C | fan 5404/5183 rpm *
+[23:58:37] LSTM/s42 ep  2 | train 0.543 | val 0.625 loss 0.943 |  0.1s | GPU 58°C 70% 25.8W | CPU 81°C | fan 5390/5170 rpm *
+[23:58:37] LSTM/s42 ep  3 | train 0.648 | val 0.592 loss 0.813 |  0.1s | GPU 58°C 70% 26.8W | CPU 81°C | fan 5404/5195 rpm *
+[23:58:38] LSTM/s42 ep  4 | train 0.682 | val 0.734 loss 0.741 |  0.1s | GPU 58°C 70% 27.2W | CPU 81°C | fan 5390/5220 rpm *
+[23:58:38] LSTM/s42 ep  5 | train 0.829 | val 0.842 loss 0.570 |  0.1s | GPU 58°C 70% 27.8W | CPU 81°C | fan 5404/5195 rpm *
+[23:58:38] LSTM/s42 ep  6 | train 0.880 | val 0.916 loss 0.330 |  0.1s | GPU 58°C 70% 29.6W | CPU 81°C | fan 5404/5195 rpm *
+[23:58:38] LSTM/s42 ep  7 | train 0.908 | val 0.917 loss 0.329 |  0.1s | GPU 58°C 70% 29.6W | CPU 81°C | fan 5404/5220 rpm *
+[23:58:38] LSTM/s42 ep  8 | train 0.920 | val 0.904 loss 0.368 |  0.1s | GPU 59°C 70% 29.6W | CPU 81°C | fan 5390/5183 rpm
+[23:58:38] LSTM/s42 ep  9 | train 0.927 | val 0.867 loss 0.442 |  0.1s | GPU 59°C 70% 29.6W | CPU 81°C | fan 5390/5208 rpm
+[23:58:39] LSTM/s42 ep 10 | train 0.941 | val 0.925 loss 0.308 |  0.1s | GPU 59°C 70% 29.7W | CPU 81°C | fan 5404/5183 rpm *
+[23:58:39] LSTM/s42 ep 11 | train 0.946 | val 0.911 loss 0.328 |  0.1s | GPU 58°C 91% 29.8W | CPU 81°C | fan 5390/5233 rpm
+[23:58:39] LSTM/s42 ep 12 | train 0.956 | val 0.929 loss 0.272 |  0.1s | GPU 58°C 91% 29.6W | CPU 81°C | fan 5404/5208 rpm *
+[23:58:39] LSTM/s42 ep 13 | train 0.949 | val 0.897 loss 0.425 |  0.1s | GPU 58°C 60% 29.7W | CPU 81°C | fan 5363/5195 rpm
+[23:58:39] LSTM/s42 ep 14 | train 0.954 | val 0.894 loss 0.363 |  0.1s | GPU 58°C 60% 29.8W | CPU 81°C | fan 5404/5208 rpm
+[23:58:40] LSTM/s42 ep 15 | train 0.952 | val 0.925 loss 0.315 |  0.1s | GPU 58°C 60% 29.1W | CPU 81°C | fan 5390/5208 rpm
+[23:58:40] LSTM/s42 ep 16 | train 0.953 | val 0.903 loss 0.387 |  0.1s | GPU 59°C 60% 29.1W | CPU 81°C | fan 5404/5195 rpm
+[23:58:40] LSTM/s42 ep 17 | train 0.947 | val 0.899 loss 0.359 |  0.1s | GPU 59°C 60% 29.1W | CPU 81°C | fan 5417/5208 rpm
+[23:58:40] LSTM/s42 ep 18 | train 0.953 | val 0.901 loss 0.413 |  0.1s | GPU 58°C 60% 29.5W | CPU 80°C | fan 5390/5183 rpm
+[23:58:40] LSTM/s42 ep 19 | train 0.964 | val 0.904 loss 0.324 |  0.1s | GPU 58°C 60% 29.6W | CPU 80°C | fan 5404/5195 rpm
+[23:58:40] LSTM/s42 ep 20 | train 0.960 | val 0.933 loss 0.307 |  0.1s | GPU 58°C 60% 29.6W | CPU 80°C | fan 5390/5220 rpm
+[23:58:40] LSTM/s42 early stopping: 20-epoxa
+[23:58:41] frac__LSTM__ch9__f0.5__s42: TEST aniqlik 0.8921, macro F1 0.8930
+[23:58:41] === frac__LSTM__ch9__f0.5__s7: 52870 parametr, train 2961 namuna ===
+[23:58:41] LSTM/s7 ep  1 | train 0.338 | val 0.392 loss 1.407 |  0.1s | GPU 58°C 60% 28.5W | CPU 81°C | fan 5417/5195 rpm *
+[23:58:41] LSTM/s7 ep  2 | train 0.534 | val 0.611 loss 0.908 |  0.1s | GPU 58°C 60% 28.6W | CPU 81°C | fan 5390/5208 rpm *
+[23:58:41] LSTM/s7 ep  3 | train 0.636 | val 0.631 loss 0.837 |  0.1s | GPU 58°C 77% 28.6W | CPU 81°C | fan 5404/5195 rpm *
+[23:58:41] LSTM/s7 ep  4 | train 0.658 | val 0.630 loss 0.850 |  0.1s | GPU 59°C 77% 28.6W | CPU 81°C | fan 5404/5208 rpm
+[23:58:42] LSTM/s7 ep  5 | train 0.703 | val 0.711 loss 0.846 |  0.1s | GPU 58°C 77% 28.6W | CPU 81°C | fan 5390/5183 rpm
+[23:58:42] LSTM/s7 ep  6 | train 0.817 | val 0.834 loss 0.582 |  0.1s | GPU 58°C 77% 29.4W | CPU 81°C | fan 5390/5183 rpm *
+[23:58:42] LSTM/s7 ep  7 | train 0.893 | val 0.871 loss 0.483 |  0.1s | GPU 58°C 77% 29.6W | CPU 81°C | fan 5417/5208 rpm *
+[23:58:42] LSTM/s7 ep  8 | train 0.924 | val 0.868 loss 0.476 |  0.1s | GPU 58°C 77% 29.5W | CPU 81°C | fan 5404/5183 rpm *
+[23:58:42] LSTM/s7 ep  9 | train 0.938 | val 0.820 loss 0.470 |  0.1s | GPU 58°C 77% 29.5W | CPU 81°C | fan 5377/5220 rpm *
+[23:58:42] LSTM/s7 ep 10 | train 0.934 | val 0.856 loss 0.469 |  0.1s | GPU 58°C 77% 29.5W | CPU 81°C | fan 5377/5233 rpm *
+[23:58:43] LSTM/s7 ep 11 | train 0.946 | val 0.861 loss 0.525 |  0.1s | GPU 58°C 77% 29.5W | CPU 82°C | fan 5404/5208 rpm
+[23:58:43] LSTM/s7 ep 12 | train 0.948 | val 0.870 loss 0.487 |  0.1s | GPU 58°C 90% 29.6W | CPU 82°C | fan 5404/5170 rpm
+[23:58:43] LSTM/s7 ep 13 | train 0.947 | val 0.892 loss 0.511 |  0.1s | GPU 58°C 90% 29.6W | CPU 83°C | fan 5390/5195 rpm
+[23:58:43] LSTM/s7 ep 14 | train 0.951 | val 0.847 loss 0.502 |  0.1s | GPU 58°C 60% 29.7W | CPU 83°C | fan 5404/5195 rpm
+[23:58:43] LSTM/s7 ep 15 | train 0.951 | val 0.837 loss 0.615 |  0.1s | GPU 59°C 60% 29.7W | CPU 83°C | fan 5390/5246 rpm
+[23:58:44] LSTM/s7 ep 16 | train 0.955 | val 0.873 loss 0.505 |  0.1s | GPU 58°C 60% 29.7W | CPU 83°C | fan 5390/5220 rpm
+[23:58:44] LSTM/s7 ep 17 | train 0.957 | val 0.869 loss 0.486 |  0.1s | GPU 59°C 60% 29.8W | CPU 84°C | fan 5404/5220 rpm
+[23:58:44] LSTM/s7 ep 18 | train 0.959 | val 0.898 loss 0.491 |  0.1s | GPU 58°C 60% 29.9W | CPU 84°C | fan 5404/5195 rpm
+[23:58:44] LSTM/s7 early stopping: 18-epoxa
+[23:58:44] frac__LSTM__ch9__f0.5__s7: TEST aniqlik 0.8744, macro F1 0.8752
+[23:58:44] === frac__LSTM__ch9__f0.5__s2024: 52870 parametr, train 2961 namuna ===
+[23:58:44] LSTM/s2024 ep  1 | train 0.360 | val 0.412 loss 1.371 |  0.1s | GPU 58°C 37% 28.9W | CPU 85°C | fan 5390/5183 rpm *
+[23:58:44] LSTM/s2024 ep  2 | train 0.553 | val 0.612 loss 0.818 |  0.1s | GPU 58°C 37% 28.6W | CPU 86°C | fan 5431/5220 rpm *
+[23:58:45] LSTM/s2024 ep  3 | train 0.634 | val 0.631 loss 0.823 |  0.1s | GPU 58°C 37% 28.3W | CPU 86°C | fan 5390/5208 rpm
+[23:58:45] LSTM/s2024 ep  4 | train 0.733 | val 0.790 loss 0.618 |  0.1s | GPU 58°C 60% 28.7W | CPU 85°C | fan 5377/5195 rpm *
+[23:58:45] LSTM/s2024 ep  5 | train 0.854 | val 0.862 loss 0.465 |  0.1s | GPU 58°C 60% 28.5W | CPU 85°C | fan 5390/5220 rpm *
+[23:58:45] LSTM/s2024 ep  6 | train 0.902 | val 0.857 loss 0.403 |  0.1s | GPU 58°C 60% 29.1W | CPU 85°C | fan 5404/5220 rpm *
+[23:58:45] LSTM/s2024 ep  7 | train 0.928 | val 0.883 loss 0.435 |  0.1s | GPU 58°C 60% 29.4W | CPU 84°C | fan 5417/5195 rpm
+[23:58:45] LSTM/s2024 ep  8 | train 0.939 | val 0.891 loss 0.385 |  0.1s | GPU 58°C 60% 29.6W | CPU 84°C | fan 5377/5208 rpm *
+[23:58:46] LSTM/s2024 ep  9 | train 0.938 | val 0.855 loss 0.380 |  0.1s | GPU 58°C 62% 29.5W | CPU 84°C | fan 5377/5208 rpm *
+[23:58:46] LSTM/s2024 ep 10 | train 0.945 | val 0.820 loss 0.552 |  0.1s | GPU 58°C 62% 29.6W | CPU 83°C | fan 5404/5195 rpm
+[23:58:46] LSTM/s2024 ep 11 | train 0.942 | val 0.840 loss 0.402 |  0.1s | GPU 58°C 62% 29.7W | CPU 83°C | fan 5404/5195 rpm
+[23:58:46] LSTM/s2024 ep 12 | train 0.941 | val 0.889 loss 0.470 |  0.1s | GPU 58°C 62% 29.6W | CPU 83°C | fan 5404/5208 rpm
+[23:58:46] LSTM/s2024 ep 13 | train 0.952 | val 0.829 loss 0.509 |  0.1s | GPU 58°C 62% 29.7W | CPU 83°C | fan 5390/5195 rpm
+[23:58:47] LSTM/s2024 ep 14 | train 0.951 | val 0.848 loss 0.622 |  0.1s | GPU 58°C 62% 29.6W | CPU 83°C | fan 5390/5208 rpm
+[23:58:47] LSTM/s2024 ep 15 | train 0.952 | val 0.841 loss 0.474 |  0.1s | GPU 58°C 69% 29.8W | CPU 82°C | fan 5417/5208 rpm
+[23:58:47] LSTM/s2024 ep 16 | train 0.954 | val 0.870 loss 0.421 |  0.1s | GPU 58°C 69% 29.1W | CPU 82°C | fan 5404/5195 rpm
+[23:58:47] LSTM/s2024 ep 17 | train 0.953 | val 0.867 loss 0.395 |  0.1s | GPU 58°C 72% 29.1W | CPU 82°C | fan 5377/5195 rpm
+[23:58:47] LSTM/s2024 early stopping: 17-epoxa
+[23:58:47] frac__LSTM__ch9__f0.5__s2024: TEST aniqlik 0.8924, macro F1 0.8916
+[23:58:47] === frac__CNN-LSTM__ch9__f0.5__s42: 57414 parametr, train 2961 namuna ===
+[23:58:47] CNN-LSTM/s42 ep  1 | train 0.626 | val 0.815 loss 0.591 |  0.1s | GPU 57°C 72% 27.7W | CPU 82°C | fan 5390/5220 rpm *
+[23:58:48] CNN-LSTM/s42 ep  2 | train 0.854 | val 0.871 loss 0.411 |  0.1s | GPU 58°C 72% 27.1W | CPU 82°C | fan 5404/5220 rpm *
+[23:58:48] CNN-LSTM/s42 ep  3 | train 0.924 | val 0.936 loss 0.235 |  0.1s | GPU 58°C 72% 26.4W | CPU 81°C | fan 5390/5195 rpm *
+[23:58:48] CNN-LSTM/s42 ep  4 | train 0.940 | val 0.927 loss 0.252 |  0.1s | GPU 58°C 72% 26.1W | CPU 81°C | fan 5377/5195 rpm
+[23:58:48] CNN-LSTM/s42 ep  5 | train 0.944 | val 0.924 loss 0.271 |  0.1s | GPU 57°C 49% 25.7W | CPU 80°C | fan 5404/5208 rpm
+[23:58:48] CNN-LSTM/s42 ep  6 | train 0.953 | val 0.946 loss 0.250 |  0.2s | GPU 57°C 49% 26.0W | CPU 80°C | fan 5377/5208 rpm
+[23:58:49] CNN-LSTM/s42 ep  7 | train 0.948 | val 0.927 loss 0.257 |  0.1s | GPU 57°C 49% 25.6W | CPU 80°C | fan 5404/5183 rpm
+[23:58:49] CNN-LSTM/s42 ep  8 | train 0.949 | val 0.901 loss 0.255 |  0.1s | GPU 57°C 77% 25.5W | CPU 80°C | fan 5404/5208 rpm
+[23:58:49] CNN-LSTM/s42 ep  9 | train 0.953 | val 0.922 loss 0.254 |  0.1s | GPU 57°C 77% 25.5W | CPU 81°C | fan 5404/5195 rpm
+[23:58:49] CNN-LSTM/s42 ep 10 | train 0.955 | val 0.938 loss 0.252 |  0.1s | GPU 58°C 77% 25.6W | CPU 81°C | fan 5390/5208 rpm
+[23:58:49] CNN-LSTM/s42 ep 11 | train 0.952 | val 0.906 loss 0.264 |  0.1s | GPU 57°C 77% 25.9W | CPU 81°C | fan 5390/5195 rpm
+[23:58:49] CNN-LSTM/s42 early stopping: 11-epoxa
+[23:58:49] frac__CNN-LSTM__ch9__f0.5__s42: TEST aniqlik 0.8989, macro F1 0.8979
+[23:58:49] === frac__CNN-LSTM__ch9__f0.5__s7: 57414 parametr, train 2961 namuna ===
+[23:58:50] CNN-LSTM/s7 ep  1 | train 0.612 | val 0.819 loss 0.591 |  0.1s | GPU 57°C 77% 25.8W | CPU 82°C | fan 5417/5208 rpm *
+[23:58:50] CNN-LSTM/s7 ep  2 | train 0.875 | val 0.921 loss 0.307 |  0.1s | GPU 57°C 91% 25.3W | CPU 82°C | fan 5404/5183 rpm *
+[23:58:50] CNN-LSTM/s7 ep  3 | train 0.933 | val 0.876 loss 0.359 |  0.1s | GPU 58°C 91% 25.7W | CPU 82°C | fan 5377/5183 rpm
+[23:58:50] CNN-LSTM/s7 ep  4 | train 0.943 | val 0.890 loss 0.293 |  0.1s | GPU 58°C 91% 26.1W | CPU 82°C | fan 5390/5208 rpm *
+[23:58:50] CNN-LSTM/s7 ep  5 | train 0.950 | val 0.917 loss 0.287 |  0.1s | GPU 57°C 91% 26.1W | CPU 82°C | fan 5404/5195 rpm *
+[23:58:50] CNN-LSTM/s7 ep  6 | train 0.945 | val 0.910 loss 0.247 |  0.1s | GPU 57°C 91% 26.0W | CPU 82°C | fan 5417/5220 rpm *
+[23:58:51] CNN-LSTM/s7 ep  7 | train 0.950 | val 0.937 loss 0.255 |  0.1s | GPU 57°C 91% 26.5W | CPU 82°C | fan 5390/5208 rpm
+[23:58:51] CNN-LSTM/s7 ep  8 | train 0.943 | val 0.897 loss 0.315 |  0.1s | GPU 57°C 91% 26.5W | CPU 82°C | fan 5377/5220 rpm
+[23:58:51] CNN-LSTM/s7 ep  9 | train 0.950 | val 0.914 loss 0.264 |  0.1s | GPU 57°C 91% 26.5W | CPU 82°C | fan 5417/5183 rpm
+[23:58:51] CNN-LSTM/s7 ep 10 | train 0.952 | val 0.938 loss 0.249 |  0.1s | GPU 57°C 91% 26.4W | CPU 82°C | fan 5417/5208 rpm
+[23:58:51] CNN-LSTM/s7 ep 11 | train 0.953 | val 0.915 loss 0.234 |  0.1s | GPU 57°C 91% 26.0W | CPU 82°C | fan 5417/5195 rpm *
+[23:58:52] CNN-LSTM/s7 ep 12 | train 0.953 | val 0.931 loss 0.213 |  0.1s | GPU 57°C 91% 26.6W | CPU 83°C | fan 5363/5195 rpm *
+[23:58:52] CNN-LSTM/s7 ep 13 | train 0.956 | val 0.945 loss 0.261 |  0.1s | GPU 57°C 91% 26.6W | CPU 83°C | fan 5390/5195 rpm
+[23:58:52] CNN-LSTM/s7 ep 14 | train 0.955 | val 0.907 loss 0.253 |  0.1s | GPU 57°C 91% 26.7W | CPU 83°C | fan 5404/5220 rpm
+[23:58:52] CNN-LSTM/s7 ep 15 | train 0.950 | val 0.899 loss 0.382 |  0.1s | GPU 57°C 91% 26.5W | CPU 83°C | fan 5404/5208 rpm
+[23:58:52] CNN-LSTM/s7 ep 16 | train 0.957 | val 0.905 loss 0.298 |  0.1s | GPU 57°C 91% 26.7W | CPU 83°C | fan 5404/5195 rpm
+[23:58:52] CNN-LSTM/s7 ep 17 | train 0.959 | val 0.878 loss 0.359 |  0.1s | GPU 57°C 91% 26.7W | CPU 83°C | fan 5377/5208 rpm
+[23:58:53] CNN-LSTM/s7 ep 18 | train 0.957 | val 0.899 loss 0.283 |  0.1s | GPU 57°C 91% 26.7W | CPU 83°C | fan 5390/5195 rpm
+[23:58:53] CNN-LSTM/s7 ep 19 | train 0.957 | val 0.909 loss 0.278 |  0.1s | GPU 57°C 91% 26.6W | CPU 83°C | fan 5404/5195 rpm
+[23:58:53] CNN-LSTM/s7 ep 20 | train 0.960 | val 0.910 loss 0.293 |  0.1s | GPU 57°C 91% 26.6W | CPU 83°C | fan 5404/5220 rpm
+[23:58:53] CNN-LSTM/s7 early stopping: 20-epoxa
+[23:58:53] frac__CNN-LSTM__ch9__f0.5__s7: TEST aniqlik 0.9203, macro F1 0.9206
+[23:58:53] === frac__CNN-LSTM__ch9__f0.5__s2024: 57414 parametr, train 2961 namuna ===
+[23:58:53] CNN-LSTM/s2024 ep  1 | train 0.640 | val 0.815 loss 0.606 |  0.1s | GPU 57°C 91% 25.3W | CPU 84°C | fan 5390/5208 rpm *
+[23:58:53] CNN-LSTM/s2024 ep  2 | train 0.880 | val 0.852 loss 0.433 |  0.1s | GPU 57°C 91% 25.7W | CPU 84°C | fan 5390/5183 rpm *
+[23:58:54] CNN-LSTM/s2024 ep  3 | train 0.919 | val 0.821 loss 0.428 |  0.1s | GPU 57°C 91% 25.9W | CPU 83°C | fan 5417/5195 rpm *
+[23:58:54] CNN-LSTM/s2024 ep  4 | train 0.930 | val 0.911 loss 0.247 |  0.1s | GPU 57°C 91% 25.3W | CPU 83°C | fan 5390/5220 rpm *
+[23:58:54] CNN-LSTM/s2024 ep  5 | train 0.941 | val 0.931 loss 0.234 |  0.1s | GPU 57°C 91% 25.6W | CPU 82°C | fan 5404/5208 rpm *
+[23:58:54] CNN-LSTM/s2024 ep  6 | train 0.946 | val 0.945 loss 0.211 |  0.1s | GPU 57°C 65% 25.5W | CPU 82°C | fan 5390/5208 rpm *
+[23:58:54] CNN-LSTM/s2024 ep  7 | train 0.951 | val 0.906 loss 0.250 |  0.1s | GPU 57°C 65% 26.5W | CPU 81°C | fan 5417/5183 rpm
+[23:58:55] CNN-LSTM/s2024 ep  8 | train 0.947 | val 0.908 loss 0.250 |  0.1s | GPU 57°C 65% 26.4W | CPU 81°C | fan 5417/5208 rpm
+[23:58:55] CNN-LSTM/s2024 ep  9 | train 0.944 | val 0.900 loss 0.273 |  0.1s | GPU 57°C 65% 26.4W | CPU 81°C | fan 5390/5208 rpm
+[23:58:55] CNN-LSTM/s2024 ep 10 | train 0.948 | val 0.894 loss 0.294 |  0.1s | GPU 57°C 65% 26.1W | CPU 80°C | fan 5390/5195 rpm
+[23:58:55] CNN-LSTM/s2024 ep 11 | train 0.952 | val 0.849 loss 0.389 |  0.1s | GPU 57°C 65% 26.4W | CPU 80°C | fan 5417/5183 rpm
+[23:58:55] CNN-LSTM/s2024 ep 12 | train 0.955 | val 0.894 loss 0.275 |  0.1s | GPU 57°C 55% 26.4W | CPU 80°C | fan 5404/5195 rpm
+[23:58:55] CNN-LSTM/s2024 ep 13 | train 0.958 | val 0.910 loss 0.271 |  0.1s | GPU 57°C 55% 26.5W | CPU 80°C | fan 5390/5195 rpm
+[23:58:56] CNN-LSTM/s2024 ep 14 | train 0.957 | val 0.910 loss 0.328 |  0.1s | GPU 57°C 55% 26.4W | CPU 80°C | fan 5390/5208 rpm
+[23:58:56] CNN-LSTM/s2024 early stopping: 14-epoxa
+[23:58:56] frac__CNN-LSTM__ch9__f0.5__s2024: TEST aniqlik 0.8860, macro F1 0.8869
+[23:58:56] inferens CNN: GPU 0.36 ms, CPU 0.22 ms
+[23:58:56] inferens LSTM: GPU 0.27 ms, CPU 0.54 ms
+[23:58:56] inferens CNN-LSTM: GPU 0.39 ms, CPU 0.37 ms
+[23:58:57] inferens GRU: GPU 0.22 ms, CPU 2.79 ms
+[23:58:57] 
+NATIJALAR JADVALI
+          Parametrlar Test aniqligi, %         Macro F1 Epoxa vaqti, s O‘qitish vaqti, s GPU xotira, MB  Inferens GPU, ms  Inferens CPU, ms
+model                                                                                                                                      
+CNN             49478     91.34 ± 0.65  0.9139 ± 0.0065           0.24               3.0          113.3              0.36              0.22
+LSTM            52870     89.15 ± 1.27  0.8918 ± 0.0125           0.25               5.0          425.8              0.27              0.54
+CNN-LSTM        57414     90.60 ± 1.27  0.9068 ± 0.0128           0.24               3.5          275.3              0.39              0.37
+[23:58:59] TAYYOR. Natijalar: results/, grafiklar: results/figures/

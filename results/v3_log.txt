@@ -1,0 +1,26 @@
+[01:31:09] v3 sinflar (8): Yurish, Yugurish, Zinadan chiqish, Zinadan tushish, O‘tirish, Turish, Yotish, Velosiped
+[01:31:09]   train:  75997 oyna | Yurish 16625, Yugurish 6277, Zinadan chiqish 7671, Zinadan tushish 6797, O‘tirish 16440, Turish 15427, Yotish 1132, Velosiped 5628
+[01:31:09]   val  :  11419 oyna | Yurish 2522, Yugurish 847, Zinadan chiqish 1327, Zinadan tushish 1110, O‘tirish 2406, Turish 2207, Yotish 275, Velosiped 725
+[01:31:09]   test :  23312 oyna | Yurish 5078, Yugurish 1619, Zinadan chiqish 2490, Zinadan tushish 2132, O‘tirish 4764, Turish 4779, Yotish 537, Velosiped 1913
+[01:31:09] --- v3__CNN-wide__s42: 189576 parametr | GPU 36°C 0% 4.9W | CPU 67°C | fan 5377/5183 rpm
+[01:34:03] v3__CNN-wide__s42: test 0.9517 | F1 0.9444 | 30° 0.8829 | hhar 0.980 | motionsense 0.962 | uci 0.863 | wisdm 0.936 | 29 epoxa, 171 s
+[01:34:03] --- v3__CNN-wide__s7: 189576 parametr | GPU 52°C 100% 32.4W | CPU 87°C | fan 5390/5208 rpm
+[01:37:42] v3__CNN-wide__s7: test 0.9515 | F1 0.9440 | 30° 0.8856 | hhar 0.977 | motionsense 0.971 | uci 0.860 | wisdm 0.936 | 37 epoxa, 217 s
+[01:37:42] --- v3__CNN-wide__s2024: 189576 parametr | GPU 53°C 100% 34.4W | CPU 88°C | fan 5404/5208 rpm
+[01:40:51] v3__CNN-wide__s2024: test 0.9478 | F1 0.9396 | 30° 0.8889 | hhar 0.975 | motionsense 0.960 | uci 0.861 | wisdm 0.931 | 32 epoxa, 187 s
+[01:40:51] --- v3__CNN__s42: 49736 parametr | GPU 54°C 100% 29.0W | CPU 87°C | fan 5377/5195 rpm
+[01:41:43] v3__CNN__s42: test 0.9342 | F1 0.9216 | 30° 0.8665 | hhar 0.950 | motionsense 0.947 | uci 0.837 | wisdm 0.947 | 18 epoxa, 51 s
+[01:41:43] --- v3__CNN__s7: 49736 parametr | GPU 52°C 85% 28.5W | CPU 86°C | fan 5404/5208 rpm
+[01:42:47] v3__CNN__s7: test 0.9455 | F1 0.9391 | 30° 0.8756 | hhar 0.969 | motionsense 0.955 | uci 0.854 | wisdm 0.940 | 22 epoxa, 63 s
+[01:42:47] --- v3__CNN__s2024: 49736 parametr | GPU 52°C 99% 28.1W | CPU 86°C | fan 5417/5195 rpm
+[01:43:47] v3__CNN__s2024: test 0.9342 | F1 0.9253 | 30° 0.8701 | hhar 0.956 | motionsense 0.950 | uci 0.833 | wisdm 0.933 | 21 epoxa, 60 s
+[01:43:47] 
+NATIJA (o'rtacha ± og'ish, %):
+model                     CNN      CNN-wide
+test_acc         93.80 ± 0.65  95.03 ± 0.22
+test_f1          92.87 ± 0.92  94.27 ± 0.27
+acc_hhar         95.85 ± 1.01  97.73 ± 0.21
+acc_motionsense  95.07 ± 0.41  96.43 ± 0.58
+acc_uci          84.13 ± 1.12  86.12 ± 0.19
+acc_wisdm        93.99 ± 0.67  93.41 ± 0.31
+test_rot30       87.08 ± 0.46  88.58 ± 0.31

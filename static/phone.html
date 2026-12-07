@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Harakatni tanish</title>
+<style>
+  :root { --green: #2F7D5B; --terra: #C2603A; --sage: #9DB08A; --bg: #F6F5F1; --ink: #1F2A24; --muted: #6B746E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.4 system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+  main { max-width: 480px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 18px; margin: 4px 0 12px; }
+  .card { background: #fff; border-radius: 14px; padding: 14px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  #activity { font-size: 40px; font-weight: 700; text-align: center; color: var(--green); padding: 10px 0 2px; min-height: 64px; }
+  #status { text-align: center; color: var(--muted); font-size: 13px; }
+  .row { display: grid; grid-template-columns: 128px 1fr 48px; align-items: center; gap: 8px; margin: 6px 0; font-size: 14px; }
+  .bar { height: 12px; background: #E7E8E3; border-radius: 6px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--sage); transition: width .3s; }
+  .row.top .bar i { background: var(--green); }
+  .row.top { font-weight: 600; }
+  .pct { text-align: right; font-variant-numeric: tabular-nums; }
+  button, select { width: 100%; font: inherit; padding: 12px; border-radius: 10px; border: 0; margin-top: 8px; }
+  button { background: var(--green); color: #fff; font-weight: 600; }
+  button.secondary { background: #E7E8E3; color: var(--ink); }
+  button.rec { background: var(--terra); }
+  button:disabled { opacity: .5; }
+  select { background: #F0F0EC; }
+  .hint { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+  .warn { color: var(--terra); font-weight: 600; }
+  .stats { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Smartfon sensorlari orqali harakatni tanish</h1>
+
+  <div class="card">
+    <div id="activity">—</div>
+    <div id="status">Boshlash tugmasini bosing</div>
+    <div id="bars"></div>
+    <div class="stats"><span id="hz">0 Hz</span><span id="win">0 oyna</span><span id="cal">kalibrlanmagan</span></div>
+  </div>
+
+  <div class="card">
+    <button id="start">Boshlash</button>
+    <button id="calib" class="secondary" disabled>Kalibrlash: 5 soniya tik turing</button>
+    <p class="hint">Telefonni belga, <b>vertikal</b> (tepasi yuqorida), <b>ekrani oldinga</b> qaratib qo‘ying. Ekran o‘chmasin: sahifa ochiq tursin.</p>
+    <p class="hint warn" id="calmsg"></p>
+  </div>
+
+  <div class="card">
+    <select id="label">
+      <option value="0">Yurish</option><option value="1">Zinadan chiqish</option><option value="2">Zinadan tushish</option>
+      <option value="3">O‘tirish</option><option value="4">Turish</option><option value="5">Yotish</option>
+    </select>
+    <button id="rec" class="rec" disabled>● Yozib olishni boshlash</button>
+    <p class="hint" id="recmsg">Test uchun: harakatni tanlang, yozishni boshlang va 30–60 soniya shu harakatni bajaring.</p>
+  </div>
+</main>
+
+<script>
+const CLASSES = ["Yurish", "Zinadan chiqish", "Zinadan tushish", "O‘tirish", "Turish", "Yotish"];
+const $ = id => document.getElementById(id);
+let buf = [], running = false, recording = false, calibBuf = null, wakeLock = null, sending = false;
+
+$("bars").innerHTML = CLASSES.map((c, i) =>
+  `<div class="row" id="r${i}"><span>${c}</span><div class="bar"><i id="b${i}"></i></div><span class="pct" id="p${i}">0%</span></div>`).join("");
+
+function onMotion(e) {
+  const a = e.accelerationIncludingGravity, r = e.rotationRate;
+  if (!a || a.x === null) return;
+  // [t_ms, ax, ay, az (m/s²), gx, gy, gz (°/s)]  rotationRate: beta=x, gamma=y, alpha=z
+  const row = [e.timeStamp, a.x, a.y, a.z, r ? r.beta || 0 : 0, r ? r.gamma || 0 : 0, r ? r.alpha || 0 : 0];
+  buf.push(row);
+  if (calibBuf) calibBuf.push(row);
+}
+
+async function post(path, body) {
+  const res = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  return res.json();
+}
+
+async function flush() {
+  if (!running || sending || buf.length === 0) return;
+  const samples = buf; buf = [];
+  sending = true;
+  try {
+    const d = await post("/api/data", { samples, source: "web" });
+    if (d.error) { $("status").textContent = "Xato: " + d.error; return; }
+    if (d.ignored) { $("status").textContent = "HAR sensor ilovasi ishlayapti: natija noutbuk dashboardida"; return; }
+    $("activity").textContent = d.activity;
+    const top = d.probs.indexOf(Math.max(...d.probs));
+    d.probs.forEach((p, i) => {
+      $("b" + i).style.width = (p * 100) + "%";
+      $("p" + i).textContent = Math.round(p * 100) + "%";
+      $("r" + i).classList.toggle("top", i === top && d.windows > 0);
+    });
+    $("hz").textContent = d.hz + " Hz";
+    $("win").textContent = d.windows + " oyna";
+    $("cal").textContent = d.calibrated ? "kalibrlangan ✓" : "kalibrlanmagan";
+    $("status").textContent = d.windows > 1 ? "Ishlayapti" : "Signal yig‘ilmoqda (≈3 s)…";
+    if (recording) $("recmsg").textContent = `Yozilmoqda: ${d.recording}, ${d.rec_seconds} s`;
+  } catch (err) {
+    $("status").textContent = "Noutbukka ulanib bo‘lmadi: phone_server.py ishlayaptimi?";
+  } finally { sending = false; }
+}
+
+$("start").onclick = async () => {
+  if (running) { running = false; window.removeEventListener("devicemotion", onMotion); $("start").textContent = "Boshlash"; return; }
+  if (typeof DeviceMotionEvent !== "undefined" && typeof DeviceMotionEvent.requestPermission === "function") {
+    const p = await DeviceMotionEvent.requestPermission();
+    if (p !== "granted") { $("status").textContent = "Sensorga ruxsat berilmadi"; return; }
+  }
+  if (!window.isSecureContext) { $("status").textContent = "Sahifani http://localhost:8765 orqali oching (adb reverse)"; return; }
+  window.addEventListener("devicemotion", onMotion);
+  try { wakeLock = await navigator.wakeLock.request("screen"); } catch (e) {}
+  running = true;
+  $("start").textContent = "To‘xtatish";
+  $("calib").disabled = $("rec").disabled = false;
+  setTimeout(() => { if (buf.length === 0 && running) $("status").textContent = "Sensor ma’lumoti kelmayapti"; }, 2000);
+};
+
+$("calib").onclick = () => {
+  calibBuf = [];
+  let s = 5;
+  $("calib").disabled = true;
+  $("calmsg").textContent = "";
+  const tick = setInterval(async () => {
+    $("calib").textContent = `Tik turing… ${s}`;
+    if (--s < 0) {
+      clearInterval(tick);
+      const d = await post("/api/calibrate", { samples: calibBuf });
+      calibBuf = null;
+      $("calib").textContent = "Qayta kalibrlash";
+      $("calib").disabled = false;
+      $("calmsg").textContent = d.warning || `Kalibrlandi: og‘ish ${d.tilt_deg}°`;
+    }
+  }, 1000);
+};
+
+$("rec").onclick = async () => {
+  if (!recording) {
+    const d = await post("/api/record", { action: "start", label: +$("label").value });
+    recording = true;
+    $("rec").textContent = "■ Yozishni to‘xtatish";
+    $("label").disabled = true;
+    $("recmsg").textContent = "Fayl: " + d.file;
+  } else {
+    const d = await post("/api/record", { action: "stop" });
+    recording = false;
+    $("rec").textContent = "● Yozib olishni boshlash";
+    $("label").disabled = false;
+    $("recmsg").textContent = `Saqlandi: ${d.file} (${d.samples} namuna)`;
+  }
+};
+
+document.addEventListener("visibilitychange", async () => {
+  if (document.visibilityState === "visible" && running) { try { wakeLock = await navigator.wakeLock.request("screen"); } catch (e) {} }
+});
+setInterval(flush, 250);
+</script>
+</body>
+</html>

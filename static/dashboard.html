@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harakatni tanish: real vaqt tahlili</title>
+<style>
+  :root {
+    --green: #2F7D5B; --terra: #C2603A; --sage: #9DB08A; --slate: #5B6C8F;
+    --bg: #F6F5F1; --card: #fff; --ink: #1F2A24; --muted: #6B746E; --line: #E7E8E3;
+    --c0: #2F7D5B; --c1: #C2603A; --c2: #D9A441; --c3: #5B6C8F; --c4: #9DB08A; --c5: #8C6A9E;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.4 system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 22px; flex-wrap: wrap; }
+  header h1 { font-size: 19px; margin: 0 auto 0 0; }
+  .pill { padding: 5px 12px; border-radius: 999px; background: var(--line); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .pill.ok { background: #DDEBE3; color: var(--green); font-weight: 600; }
+  .pill.bad { background: #F5E1D8; color: var(--terra); font-weight: 600; }
+  .pill.rec { background: var(--terra); color: #fff; font-weight: 600; }
+  main { display: grid; grid-template-columns: 1.05fr 1.6fr; gap: 14px; padding: 0 22px 22px; }
+  .card { background: var(--card); border-radius: 14px; padding: 16px 18px; box-shadow: 0 1px 3px rgba(0,0,0,.07); min-width: 0; }
+  .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 10px; font-weight: 600; }
+  .span2 { grid-column: 1 / -1; }
+  #activity { font-size: 54px; font-weight: 750; line-height: 1.1; color: var(--green); margin: 4px 0; }
+  #conf { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+  .seg { display: flex; gap: 6px; margin-bottom: 14px; flex-wrap: wrap; }
+  .seg button { flex: 1; font: inherit; font-size: 13px; padding: 8px 6px; border: 0; border-radius: 9px; background: var(--line); cursor: pointer; }
+  .seg button.on { background: var(--ink); color: #fff; font-weight: 600; }
+  .row { display: grid; grid-template-columns: 130px 1fr 52px; align-items: center; gap: 10px; margin: 7px 0; font-size: 14px; }
+  .bar { height: 14px; background: var(--line); border-radius: 7px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; transition: width .25s; border-radius: 7px; }
+  .row.top { font-weight: 650; }
+  .pct { text-align: right; font-variant-numeric: tabular-nums; }
+  .models { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .model { border: 1px solid var(--line); border-radius: 12px; padding: 12px; border-top: 5px solid var(--mc); }
+  .model .name { font-weight: 700; color: var(--mc); }
+  .model .act { font-size: 24px; font-weight: 700; margin: 6px 0 2px; }
+  .model .meta { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .model.diff { background: #FBF3EE; }
+  .mini { display: flex; gap: 3px; align-items: flex-end; height: 46px; margin-top: 10px; }
+  .mini i { flex: 1; background: var(--line); border-radius: 3px 3px 0 0; min-height: 2px; transition: height .25s; }
+  .agree { margin-top: 12px; color: var(--muted); font-size: 14px; }
+  .agree b { color: var(--ink); }
+  canvas { width: 100%; display: block; }
+  #accChart, #gyroChart { height: 170px; }
+  #timeline { height: 103px; }
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; background: var(--lc); vertical-align: -1px; }
+  .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tl-labels { display: grid; grid-template-rows: repeat(4, 22px); gap: 5px; font-size: 13px; color: var(--muted); padding-top: 1px; }
+  .tl { display: grid; grid-template-columns: 90px 1fr; gap: 10px; }
+  .dur { display: grid; grid-template-columns: 130px 1fr 70px; gap: 10px; align-items: center; margin: 6px 0; font-size: 14px; }
+  .empty { position: fixed; inset: 0; display: none; place-items: center; background: rgba(246,245,241,.86); z-index: 5; }
+  .empty.show { display: grid; }
+  .empty div { background: #fff; padding: 26px 30px; border-radius: 16px; box-shadow: 0 6px 30px rgba(0,0,0,.12); max-width: 520px; }
+  .empty h3 { margin: 0 0 10px; }
+  .empty ol { margin: 0; padding-left: 20px; line-height: 1.8; }
+  button.ghost { font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+  @media (max-width: 1100px) { main { grid-template-columns: 1fr; } .charts { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Smartfon sensorlari orqali harakatni tanish: real vaqt</h1>
+  <span class="pill" id="conn">Telefon kutilmoqda</span>
+  <span class="pill" id="hz">0 Hz</span>
+  <span class="pill" id="cal">kalibrlanmagan</span>
+  <span class="pill" id="sess">00:00</span>
+  <span class="pill rec" id="rec" hidden></span>
+  <button class="ghost" id="reset">Statistikani tozalash</button>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Hozirgi harakat</h2>
+    <div class="seg" id="seg"></div>
+    <div id="activity">—</div>
+    <div id="conf">Signal kutilmoqda</div>
+    <div id="bars"></div>
+  </section>
+
+  <section class="card">
+    <h2>Uchala model bir vaqtda (har biri 3 seed o‘rtachasi)</h2>
+    <div class="models" id="models"></div>
+    <div class="agree" id="agree">Modellar kelishuvi: —</div>
+  </section>
+
+  <section class="card span2">
+    <h2>Sensor signallari (oxirgi 5 soniya, UCI ko‘rinishida)</h2>
+    <div class="charts">
+      <div><canvas id="accChart" height="170"></canvas>
+        <div class="legend"><span style="--lc:#2F7D5B">body_acc x</span><span style="--lc:#C2603A">y</span><span style="--lc:#5B6C8F">z</span><span>g</span></div></div>
+      <div><canvas id="gyroChart" height="170"></canvas>
+        <div class="legend"><span style="--lc:#2F7D5B">gyro x</span><span style="--lc:#C2603A">y</span><span style="--lc:#5B6C8F">z</span><span>rad/s</span></div></div>
+    </div>
+  </section>
+
+  <section class="card span2">
+    <h2>Vaqt chizig‘i (har ustun 1,28 s, oxirgi ~2,5 daqiqa)</h2>
+    <div class="tl">
+      <div class="tl-labels"><span>Ansambl</span><span>CNN</span><span>LSTM</span><span>CNN-LSTM</span></div>
+      <canvas id="timeline" height="103"></canvas>
+    </div>
+    <div class="legend" id="tlLegend"></div>
+  </section>
+
+  <section class="card span2">
+    <h2>Har bir harakatga ketgan vaqt (seans davomida)</h2>
+    <div id="durs"></div>
+  </section>
+</main>
+
+<div class="empty" id="empty"><div>
+  <h3>Telefon hali ma’lumot yubormayapti</h3>
+  <ol>
+    <li>Telefonni ulang: <code>adb pair</code>, keyin <code>adb connect</code>. Sahifa telefonda o‘zi ochiladi</li>
+    <li><b>Boshlash</b> tugmasini bosing</li>
+    <li>Telefonni belga vertikal, ekrani oldinga qaratib qo‘ying</li>
+    <li><b>Kalibrlash</b>: 5 soniya tik turing</li>
+  </ol>
+  <p id="adbmsg" style="color:var(--muted);margin:12px 0 0;font-size:14px"></p>
+</div></div>
+
+<script>
+const CLASSES = ["Yurish", "Zinadan chiqish", "Zinadan tushish", "O‘tirish", "Turish", "Yotish"];
+const CCOL = ["#2F7D5B", "#C2603A", "#D9A441", "#5B6C8F", "#9DB08A", "#8C6A9E"];
+const MODELS = ["CNN", "LSTM", "CNN-LSTM"];
+const MCOL = { "CNN": "#2F7D5B", "LSTM": "#C2603A", "CNN-LSTM": "#7E9A6C" };
+const LINE = ["#2F7D5B", "#C2603A", "#5B6C8F"];
+const $ = id => document.getElementById(id);
+let selected = "all", seenData = false;
+
+// --- statik qismlar ---
+$("seg").innerHTML = [["all", "Ansambl"], ...MODELS.map(m => [m, m])]
+  .map(([k, l]) => `<button data-k="${k}">${l}</button>`).join("");
+$("seg").onclick = e => { const k = e.target.dataset.k; if (k) post("/api/select", { model: k }); };
+$("reset").onclick = () => post("/api/select", { reset: true });
+$("bars").innerHTML = CLASSES.map((c, i) =>
+  `<div class="row" id="r${i}"><span>${c}</span><div class="bar"><i id="b${i}" style="background:${CCOL[i]}"></i></div><span class="pct" id="p${i}">0%</span></div>`).join("");
+$("models").innerHTML = MODELS.map(m => `
+  <div class="model" id="m-${m}" style="--mc:${MCOL[m]}">
+    <div class="name">${m}</div>
+    <div class="act" id="ma-${m}">—</div>
+    <div class="meta" id="mm-${m}">ishonch —</div>
+    <div class="mini">${CLASSES.map((c, i) => `<i id="mb-${m}-${i}" title="${c}" style="background:${CCOL[i]}"></i>`).join("")}</div>
+  </div>`).join("");
+$("tlLegend").innerHTML = CLASSES.map((c, i) => `<span style="--lc:${CCOL[i]}">${c}</span>`).join("");
+$("durs").innerHTML = CLASSES.map((c, i) =>
+  `<div class="dur"><span>${c}</span><div class="bar"><i id="d${i}" style="background:${CCOL[i]}"></i></div><span class="pct" id="dt${i}">0 s</span></div>`).join("");
+
+async function post(path, body) {
+  await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  tick();
+}
+
+// --- canvas yordamchilari ---
+function setup(cv) {
+  if (!cv._h) cv._h = +cv.getAttribute("height");
+  const r = window.devicePixelRatio || 1, w = cv.clientWidth;
+  if (cv._w !== w || cv._r !== r) { cv.width = w * r; cv.height = cv._h * r; cv.style.height = cv._h + "px"; cv._w = w; cv._r = r; }
+  const ctx = cv.getContext("2d"); ctx.setTransform(r, 0, 0, r, 0, 0);
+  return [ctx, w, cv._h];
+}
+
+function lineChart(cv, series, fixed) {
+  const [ctx, w, h] = setup(cv);
+  ctx.clearRect(0, 0, w, h);
+  const pad = 34, n = series[0]?.length || 0;
+  let m = fixed;
+  for (const s of series) for (const v of s) m = Math.max(m, Math.abs(v));
+  ctx.strokeStyle = "#E7E8E3"; ctx.fillStyle = "#6B746E"; ctx.font = "11px system-ui"; ctx.lineWidth = 1;
+  for (const f of [-1, 0, 1]) {
+    const y = h / 2 - f * (h / 2 - 8);
+    ctx.beginPath(); ctx.moveTo(pad, y); ctx.lineTo(w, y); ctx.stroke();
+    ctx.fillText((f * m).toFixed(m < 1 ? 2 : 1), 0, y + 4);
+  }
+  if (n < 2) return;
+  series.forEach((s, k) => {
+    ctx.strokeStyle = LINE[k]; ctx.lineWidth = 1.6; ctx.beginPath();
+    s.forEach((v, i) => {
+      const x = pad + (w - pad) * (i + 250 - n) / 249, y = h / 2 - v / m * (h / 2 - 8);
+      i ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+    });
+    ctx.stroke();
+  });
+}
+
+function timeline(cv, tl) {
+  const [ctx, w, h] = setup(cv);
+  ctx.clearRect(0, 0, w, h);
+  const N = 120, bw = w / N, rowH = 22, gap = 5;
+  for (let r = 0; r < 4; r++) { ctx.fillStyle = "#F0F0EC"; ctx.fillRect(0, r * (rowH + gap), w, rowH); }
+  tl.forEach((e, i) => {
+    const x = (N - tl.length + i) * bw;
+    const cls = [e[1], ...e[3]];
+    cls.forEach((c, r) => {
+      ctx.fillStyle = CCOL[c];
+      ctx.globalAlpha = r === 0 ? 0.35 + 0.65 * e[2] : 1;
+      ctx.fillRect(x, r * (rowH + gap), Math.max(1, bw - 1), rowH);
+    });
+  });
+  ctx.globalAlpha = 1;
+}
+
+const fmt = s => { s = Math.floor(s); return String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); };
+
+// --- yangilash ---
+async function tick() {
+  let d;
+  try { d = await (await fetch("/api/state")).json(); }
+  catch (e) { $("conn").textContent = "Server o‘chiq"; $("conn").className = "pill bad"; return; }
+  if (d.connected) seenData = true;
+  $("empty").classList.toggle("show", !seenData);
+  $("adbmsg").textContent = "Holat: " + (d.adb || "");
+  $("conn").textContent = d.connected ? "Telefon ulangan" : "Telefon ma’lumoti yo‘q";
+  $("conn").className = "pill " + (d.connected ? "ok" : "bad");
+  $("hz").textContent = d.hz + " Hz · " + d.source;
+  $("cal").textContent = d.calibrated ? "kalibrlangan ✓" : "kalibrlanmagan";
+  $("cal").className = "pill " + (d.calibrated ? "ok" : "");
+  $("sess").textContent = fmt(d.session_s) + " · " + d.windows + " oyna";
+  $("rec").hidden = !d.recording;
+  if (d.recording) $("rec").textContent = `● Yozilmoqda: ${d.recording}, ${d.rec_seconds} s`;
+
+  selected = d.selected;
+  document.querySelectorAll("#seg button").forEach(b => b.classList.toggle("on", b.dataset.k === selected));
+  const top = d.probs.indexOf(Math.max(...d.probs));
+  const has = d.activity !== "—";
+  $("activity").textContent = d.activity;
+  $("activity").style.color = has ? CCOL[top] : "var(--muted)";
+  $("conf").textContent = has ? `Ishonch: ${Math.round(d.confidence * 100)}% · ${selected === "all" ? "uchala model ansambli" : selected}` : "Signal kutilmoqda (≈3 s)";
+  d.probs.forEach((p, i) => {
+    $("b" + i).style.width = (p * 100) + "%";
+    $("p" + i).textContent = Math.round(p * 100) + "%";
+    $("r" + i).classList.toggle("top", has && i === top);
+  });
+
+  const acts = MODELS.map(m => d.models[m].activity);
+  MODELS.forEach(m => {
+    const md = d.models[m];
+    $("ma-" + m).textContent = md.activity;
+    $("mm-" + m).textContent = md.activity === "—" ? "ishonch —" : `ishonch ${Math.round(md.confidence * 100)}% · ${md.ms} ms`;
+    md.probs.forEach((p, i) => $(`mb-${m}-${i}`).style.height = Math.max(4, p * 100) + "%");
+    $("m-" + m).classList.toggle("diff", md.activity !== "—" && new Set(acts).size > 1 && acts.filter(a => a === md.activity).length === 1);
+  });
+  $("agree").innerHTML = d.agreement === null ? "Modellar kelishuvi: —"
+    : `Uchala model bir xil javob bergan oynalar: <b>${Math.round(d.agreement * 100)}%</b>` +
+      (new Set(acts).size > 1 && acts[0] !== "—" ? " · hozir modellar <b>kelishmayapti</b>" : "");
+
+  lineChart($("accChart"), [0, 1, 2].map(k => d.signal.body_acc.map(r => r[k])), 0.3);
+  lineChart($("gyroChart"), [0, 1, 2].map(k => d.signal.gyro.map(r => r[k])), 0.5);
+  timeline($("timeline"), d.timeline);
+
+  const tot = d.durations.reduce((a, b) => a + b, 0) || 1;
+  d.durations.forEach((s, i) => {
+    $("d" + i).style.width = (s / tot * 100) + "%";
+    $("dt" + i).textContent = s >= 60 ? fmt(s) : Math.round(s) + " s";
+  });
+}
+setInterval(tick, 250);
+tick();
+</script>
+</body>
+</html>

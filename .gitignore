@@ -1,0 +1,25 @@
+# Datasetlar (scripts/download_data.sh bilan yuklab olinadi)
+data/
+# Shaxsiy yozuvlar: kunlik log, kalibrlash, telefon yozuvlari
+recordings/
+# Katta yoki qayta hosil qilinadigan fayllar
+checkpoints/*
+!checkpoints/norm_stats.json
+!checkpoints/v3_norm_stats.json
+!checkpoints/v3__CNN__s*.pt
+!checkpoints/v3__CNN-wide__s*.pt
+!checkpoints/main__CNN__ch9__f1.0__s*.pt
+!checkpoints/main__LSTM__ch9__f1.0__s*.pt
+!checkpoints/main__CNN-LSTM__ch9__f1.0__s*.pt
+results/*_stdout.txt
+results/monitor_log.csv
+results/*.npy
+android/build/
+android/test/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.keystore
+*.jks
+.idea/
